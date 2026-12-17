@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.cappe.aviate.mixin.rfe",
+  "plugin": "com.cappe.aviate.mixin.RfeMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BulletHitsFuelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
