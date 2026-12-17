@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "create_aviate:reinforced_wing",
+    "create_aviate:copycat_reinforced_wing",
+    "create_aviate:symmetric_wing",
+    "create_aviate:copycat_symmetric_wing"
+  ]
+}

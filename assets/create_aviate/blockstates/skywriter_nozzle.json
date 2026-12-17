@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "create_aviate:block/skywriter_nozzle"
+    },
+    "facing=down": {
+      "model": "create_aviate:block/skywriter_nozzle",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "create_aviate:block/skywriter_nozzle",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "create_aviate:block/skywriter_nozzle",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_aviate:block/skywriter_nozzle",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east": {
+      "model": "create_aviate:block/skywriter_nozzle",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

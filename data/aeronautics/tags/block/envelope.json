@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "create_aviate:paper_envelope",
+    "create_aviate:white_paper_envelope",
+    "create_aviate:orange_paper_envelope",
+    "create_aviate:magenta_paper_envelope",
+    "create_aviate:light_blue_paper_envelope",
+    "create_aviate:yellow_paper_envelope",
+    "create_aviate:lime_paper_envelope",
+    "create_aviate:pink_paper_envelope",
+    "create_aviate:gray_paper_envelope",
+    "create_aviate:light_gray_paper_envelope",
+    "create_aviate:cyan_paper_envelope",
+    "create_aviate:purple_paper_envelope",
+    "create_aviate:blue_paper_envelope",
+    "create_aviate:brown_paper_envelope",
+    "create_aviate:green_paper_envelope",
+    "create_aviate:red_paper_envelope",
+    "create_aviate:black_paper_envelope"
+  ]
+}

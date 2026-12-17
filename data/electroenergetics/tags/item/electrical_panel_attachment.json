@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "create_aviate:compass", "required": false },
+    { "id": "create_aviate:artificial_horizon", "required": false },
+    { "id": "create_aviate:text_gauge", "required": false },
+    { "id": "create_aviate:yoke", "required": false },
+    { "id": "create_aviate:push_valve", "required": false },
+    { "id": "create_aviate:gear_lever", "required": false },
+    { "id": "create_aviate:cockpit_switch", "required": false }
+  ]
+}

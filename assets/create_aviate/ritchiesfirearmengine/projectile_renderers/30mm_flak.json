@@ -1,0 +1,8 @@
+{
+  "renderer": "ritchiesfirearmengine:bullet",
+  "color": 16744448,
+  "color1": 16724736,
+  "trail_multiplier": 0.024,
+  "tracer_light": true,
+  "thickness": 0.24
+}

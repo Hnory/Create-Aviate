@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:strut_mount",
+  "properties": {
+    "sable:mass": 0.1
+  }
+}

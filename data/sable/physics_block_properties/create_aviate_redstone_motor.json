@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:redstone_motor",
+  "properties": {
+    "sable:mass": 0.3
+  }
+}

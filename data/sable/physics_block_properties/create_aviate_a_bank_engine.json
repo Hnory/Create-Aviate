@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:a_bank_engine",
+  "properties": {
+    "sable:mass": 4.5
+  }
+}

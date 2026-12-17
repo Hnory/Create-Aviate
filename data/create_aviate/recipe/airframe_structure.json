@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": ["ABA", "B B", "ABA"],
+  "key": {
+    "A": { "item": "create:andesite_alloy" },
+    "B": { "item": "minecraft:iron_bars" }
+  },
+  "result": { "id": "create_aviate:airframe_structure", "count": 2 }
+}

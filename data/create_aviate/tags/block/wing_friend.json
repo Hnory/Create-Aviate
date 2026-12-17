@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:slabs",
+      "required": false
+    },
+    {
+      "id": "create:copycat_panel",
+      "required": false
+    },
+    {
+      "id": "create:copycat_step",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_layer",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_half_layer",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_vertical_half_layer",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_stacked_half_layer",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_half_panel",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_byte_panel",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_board",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_flat_pane",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_slab",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_slice",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_vertical_slice",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_corner_slice",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_beam",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_byte",
+      "required": false
+    },
+    {
+      "id": "copycats:copycat_vertical_step",
+      "required": false
+    }
+  ]
+}

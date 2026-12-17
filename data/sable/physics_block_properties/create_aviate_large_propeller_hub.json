@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:large_propeller_hub",
+  "properties": {
+    "sable:mass": 0.6
+  }
+}

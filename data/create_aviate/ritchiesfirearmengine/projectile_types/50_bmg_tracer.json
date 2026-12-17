@@ -1,0 +1,23 @@
+{
+  "type": "ritchiesfirearmengine:bullet",
+  "muzzle_velocity": 44,
+  "drag": 0.002,
+  "quadratic_drag": true,
+  "gravity": 0.025,
+  "max_age": 450,
+  "knockback": 0.8,
+  "damage_model": [
+    {
+      "distance": 15,
+      "damage": 20
+    },
+    {
+      "distance": 120,
+      "damage": 13
+    }
+  ],
+  "damage_type": "rfe_builtin:bullet",
+  "hit_multiplier": "rfe_builtin:generic_headshot_strong_tracer",
+  "penetration": "rfe_builtin:default_ap",
+  "pass_sound": "rfe_builtin:projectile.generic.crack"
+}

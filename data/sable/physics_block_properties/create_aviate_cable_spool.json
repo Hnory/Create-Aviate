@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:cable_spool",
+  "properties": {
+    "sable:mass": 0.2
+  }
+}

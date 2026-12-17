@@ -1,0 +1,4 @@
+newmtl copycat_cover_texture
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/copycat_airframe_cover

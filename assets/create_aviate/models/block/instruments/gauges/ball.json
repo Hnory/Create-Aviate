@@ -1,0 +1,31 @@
+{
+ "textures": {
+  "t": "create_aviate:block/instruments/gauges/needle",
+  "particle": "create_aviate:block/instruments/gauges/needle"
+ },
+ "elements": [
+  {
+   "from": [
+    -0.35,
+    0,
+    -0.35
+   ],
+   "to": [
+    0.35,
+    0,
+    0.35
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t"
+    }
+   }
+  }
+ ]
+}

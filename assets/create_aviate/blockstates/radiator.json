@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=south,stack=single": {
+      "model": "create_aviate:block/radiator"
+    },
+    "facing=south,stack=bottom": {
+      "model": "create_aviate:block/tall_radiator"
+    },
+    "facing=south,stack=top": {
+      "model": "create_aviate:block/radiator_top_half"
+    },
+    "facing=west,stack=single": {
+      "model": "create_aviate:block/radiator",
+      "y": 90
+    },
+    "facing=west,stack=bottom": {
+      "model": "create_aviate:block/tall_radiator",
+      "y": 90
+    },
+    "facing=west,stack=top": {
+      "model": "create_aviate:block/radiator_top_half",
+      "y": 90
+    },
+    "facing=north,stack=single": {
+      "model": "create_aviate:block/radiator",
+      "y": 180
+    },
+    "facing=north,stack=bottom": {
+      "model": "create_aviate:block/tall_radiator",
+      "y": 180
+    },
+    "facing=north,stack=top": {
+      "model": "create_aviate:block/radiator_top_half",
+      "y": 180
+    },
+    "facing=east,stack=single": {
+      "model": "create_aviate:block/radiator",
+      "y": 270
+    },
+    "facing=east,stack=bottom": {
+      "model": "create_aviate:block/tall_radiator",
+      "y": 270
+    },
+    "facing=east,stack=top": {
+      "model": "create_aviate:block/radiator_top_half",
+      "y": 270
+    }
+  }
+}

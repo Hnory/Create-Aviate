@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "create_aviate:block/paper_plane" },
+    "facing=east": { "model": "create_aviate:block/paper_plane", "y": 90 },
+    "facing=south": { "model": "create_aviate:block/paper_plane", "y": 180 },
+    "facing=west": { "model": "create_aviate:block/paper_plane", "y": 270 }
+  }
+}

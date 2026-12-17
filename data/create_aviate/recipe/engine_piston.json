@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A  ",
+    " S ",
+    "  Z"
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "Z": {
+      "tag": "c:nuggets/zinc"
+    }
+  },
+  "result": {
+    "id": "create_aviate:engine_piston",
+    "count": 2
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "core=false": {
+   "model": "create_aviate:block/parachute/canopy_rest"
+  },
+  "core=true": {
+   "model": "create_aviate:block/parachute/canopy_core"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "create_aviate:blocks/landing_gear",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "create_aviate:landing_gear",
+     "functions": [
+      {
+       "function": "minecraft:copy_state",
+       "block": "create_aviate:landing_gear",
+       "properties": [
+        "style"
+       ]
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ]
+  }
+ ]
+}

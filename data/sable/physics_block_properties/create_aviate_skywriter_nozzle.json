@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:skywriter_nozzle",
+  "properties": {
+    "sable:mass": 0.1
+  }
+}

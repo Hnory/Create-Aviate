@@ -1,0 +1,928 @@
+{
+ "variants": {
+  "axis=x,finish=natural,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/natural/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=natural,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/natural/core_h",
+   "y": 270
+  },
+  "axis=x,finish=natural,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/natural/core_l",
+   "y": 270
+  },
+  "axis=x,finish=natural,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/natural/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=white,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/white/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=white,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/white/core_h",
+   "y": 270
+  },
+  "axis=x,finish=white,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/white/core_l",
+   "y": 270
+  },
+  "axis=x,finish=white,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/white/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=orange,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/orange/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=orange,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/orange/core_h",
+   "y": 270
+  },
+  "axis=x,finish=orange,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/orange/core_l",
+   "y": 270
+  },
+  "axis=x,finish=orange,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/orange/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=magenta,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/magenta/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=magenta,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/magenta/core_h",
+   "y": 270
+  },
+  "axis=x,finish=magenta,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/magenta/core_l",
+   "y": 270
+  },
+  "axis=x,finish=magenta,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/magenta/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=light_blue,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/light_blue/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=light_blue,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/light_blue/core_h",
+   "y": 270
+  },
+  "axis=x,finish=light_blue,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/light_blue/core_l",
+   "y": 270
+  },
+  "axis=x,finish=light_blue,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/light_blue/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=yellow,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/yellow/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=yellow,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/yellow/core_h",
+   "y": 270
+  },
+  "axis=x,finish=yellow,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/yellow/core_l",
+   "y": 270
+  },
+  "axis=x,finish=yellow,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/yellow/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=lime,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/lime/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=lime,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/lime/core_h",
+   "y": 270
+  },
+  "axis=x,finish=lime,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/lime/core_l",
+   "y": 270
+  },
+  "axis=x,finish=lime,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/lime/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=pink,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/pink/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=pink,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/pink/core_h",
+   "y": 270
+  },
+  "axis=x,finish=pink,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/pink/core_l",
+   "y": 270
+  },
+  "axis=x,finish=pink,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/pink/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=gray,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/gray/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=gray,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/gray/core_h",
+   "y": 270
+  },
+  "axis=x,finish=gray,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/gray/core_l",
+   "y": 270
+  },
+  "axis=x,finish=gray,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/gray/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=light_gray,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/light_gray/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=light_gray,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/light_gray/core_h",
+   "y": 270
+  },
+  "axis=x,finish=light_gray,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/light_gray/core_l",
+   "y": 270
+  },
+  "axis=x,finish=light_gray,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/light_gray/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=cyan,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/cyan/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=cyan,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/cyan/core_h",
+   "y": 270
+  },
+  "axis=x,finish=cyan,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/cyan/core_l",
+   "y": 270
+  },
+  "axis=x,finish=cyan,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/cyan/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=purple,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/purple/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=purple,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/purple/core_h",
+   "y": 270
+  },
+  "axis=x,finish=purple,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/purple/core_l",
+   "y": 270
+  },
+  "axis=x,finish=purple,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/purple/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=blue,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/blue/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=blue,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/blue/core_h",
+   "y": 270
+  },
+  "axis=x,finish=blue,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/blue/core_l",
+   "y": 270
+  },
+  "axis=x,finish=blue,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/blue/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=brown,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/brown/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=brown,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/brown/core_h",
+   "y": 270
+  },
+  "axis=x,finish=brown,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/brown/core_l",
+   "y": 270
+  },
+  "axis=x,finish=brown,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/brown/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=green,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/green/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=green,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/green/core_h",
+   "y": 270
+  },
+  "axis=x,finish=green,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/green/core_l",
+   "y": 270
+  },
+  "axis=x,finish=green,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/green/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=red,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/red/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=red,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/red/core_h",
+   "y": 270
+  },
+  "axis=x,finish=red,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/red/core_l",
+   "y": 270
+  },
+  "axis=x,finish=red,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/red/core_lh",
+   "y": 270
+  },
+  "axis=x,finish=black,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/black/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=black,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/black/core_h",
+   "y": 270
+  },
+  "axis=x,finish=black,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/black/core_l",
+   "y": 270
+  },
+  "axis=x,finish=black,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/black/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=natural,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/natural/core_mid"
+  },
+  "axis=z,finish=natural,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/natural/core_h"
+  },
+  "axis=z,finish=natural,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/natural/core_l"
+  },
+  "axis=z,finish=natural,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/natural/core_lh"
+  },
+  "axis=z,finish=white,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/white/core_mid"
+  },
+  "axis=z,finish=white,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/white/core_h"
+  },
+  "axis=z,finish=white,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/white/core_l"
+  },
+  "axis=z,finish=white,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/white/core_lh"
+  },
+  "axis=z,finish=orange,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/orange/core_mid"
+  },
+  "axis=z,finish=orange,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/orange/core_h"
+  },
+  "axis=z,finish=orange,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/orange/core_l"
+  },
+  "axis=z,finish=orange,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/orange/core_lh"
+  },
+  "axis=z,finish=magenta,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/magenta/core_mid"
+  },
+  "axis=z,finish=magenta,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/magenta/core_h"
+  },
+  "axis=z,finish=magenta,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/magenta/core_l"
+  },
+  "axis=z,finish=magenta,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/magenta/core_lh"
+  },
+  "axis=z,finish=light_blue,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/light_blue/core_mid"
+  },
+  "axis=z,finish=light_blue,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/light_blue/core_h"
+  },
+  "axis=z,finish=light_blue,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/light_blue/core_l"
+  },
+  "axis=z,finish=light_blue,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/light_blue/core_lh"
+  },
+  "axis=z,finish=yellow,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/yellow/core_mid"
+  },
+  "axis=z,finish=yellow,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/yellow/core_h"
+  },
+  "axis=z,finish=yellow,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/yellow/core_l"
+  },
+  "axis=z,finish=yellow,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/yellow/core_lh"
+  },
+  "axis=z,finish=lime,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/lime/core_mid"
+  },
+  "axis=z,finish=lime,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/lime/core_h"
+  },
+  "axis=z,finish=lime,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/lime/core_l"
+  },
+  "axis=z,finish=lime,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/lime/core_lh"
+  },
+  "axis=z,finish=pink,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/pink/core_mid"
+  },
+  "axis=z,finish=pink,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/pink/core_h"
+  },
+  "axis=z,finish=pink,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/pink/core_l"
+  },
+  "axis=z,finish=pink,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/pink/core_lh"
+  },
+  "axis=z,finish=gray,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/gray/core_mid"
+  },
+  "axis=z,finish=gray,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/gray/core_h"
+  },
+  "axis=z,finish=gray,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/gray/core_l"
+  },
+  "axis=z,finish=gray,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/gray/core_lh"
+  },
+  "axis=z,finish=light_gray,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/light_gray/core_mid"
+  },
+  "axis=z,finish=light_gray,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/light_gray/core_h"
+  },
+  "axis=z,finish=light_gray,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/light_gray/core_l"
+  },
+  "axis=z,finish=light_gray,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/light_gray/core_lh"
+  },
+  "axis=z,finish=cyan,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/cyan/core_mid"
+  },
+  "axis=z,finish=cyan,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/cyan/core_h"
+  },
+  "axis=z,finish=cyan,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/cyan/core_l"
+  },
+  "axis=z,finish=cyan,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/cyan/core_lh"
+  },
+  "axis=z,finish=purple,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/purple/core_mid"
+  },
+  "axis=z,finish=purple,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/purple/core_h"
+  },
+  "axis=z,finish=purple,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/purple/core_l"
+  },
+  "axis=z,finish=purple,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/purple/core_lh"
+  },
+  "axis=z,finish=blue,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/blue/core_mid"
+  },
+  "axis=z,finish=blue,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/blue/core_h"
+  },
+  "axis=z,finish=blue,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/blue/core_l"
+  },
+  "axis=z,finish=blue,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/blue/core_lh"
+  },
+  "axis=z,finish=brown,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/brown/core_mid"
+  },
+  "axis=z,finish=brown,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/brown/core_h"
+  },
+  "axis=z,finish=brown,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/brown/core_l"
+  },
+  "axis=z,finish=brown,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/brown/core_lh"
+  },
+  "axis=z,finish=green,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/green/core_mid"
+  },
+  "axis=z,finish=green,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/green/core_h"
+  },
+  "axis=z,finish=green,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/green/core_l"
+  },
+  "axis=z,finish=green,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/green/core_lh"
+  },
+  "axis=z,finish=red,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/red/core_mid"
+  },
+  "axis=z,finish=red,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/red/core_h"
+  },
+  "axis=z,finish=red,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/red/core_l"
+  },
+  "axis=z,finish=red,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/red/core_lh"
+  },
+  "axis=z,finish=black,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/black/core_mid"
+  },
+  "axis=z,finish=black,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/black/core_h"
+  },
+  "axis=z,finish=black,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/black/core_l"
+  },
+  "axis=z,finish=black,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/black/core_lh"
+  },
+  "axis=x,finish=maroon,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/maroon/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=maroon,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/maroon/core_h",
+   "y": 270
+  },
+  "axis=x,finish=maroon,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/maroon/core_l",
+   "y": 270
+  },
+  "axis=x,finish=maroon,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/maroon/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=maroon,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/maroon/core_mid"
+  },
+  "axis=z,finish=maroon,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/maroon/core_h"
+  },
+  "axis=z,finish=maroon,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/maroon/core_l"
+  },
+  "axis=z,finish=maroon,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/maroon/core_lh"
+  },
+  "axis=x,finish=rose,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/rose/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=rose,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/rose/core_h",
+   "y": 270
+  },
+  "axis=x,finish=rose,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/rose/core_l",
+   "y": 270
+  },
+  "axis=x,finish=rose,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/rose/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=rose,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/rose/core_mid"
+  },
+  "axis=z,finish=rose,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/rose/core_h"
+  },
+  "axis=z,finish=rose,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/rose/core_l"
+  },
+  "axis=z,finish=rose,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/rose/core_lh"
+  },
+  "axis=x,finish=coral,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/coral/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=coral,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/coral/core_h",
+   "y": 270
+  },
+  "axis=x,finish=coral,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/coral/core_l",
+   "y": 270
+  },
+  "axis=x,finish=coral,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/coral/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=coral,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/coral/core_mid"
+  },
+  "axis=z,finish=coral,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/coral/core_h"
+  },
+  "axis=z,finish=coral,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/coral/core_l"
+  },
+  "axis=z,finish=coral,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/coral/core_lh"
+  },
+  "axis=x,finish=indigo,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/indigo/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=indigo,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/indigo/core_h",
+   "y": 270
+  },
+  "axis=x,finish=indigo,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/indigo/core_l",
+   "y": 270
+  },
+  "axis=x,finish=indigo,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/indigo/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=indigo,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/indigo/core_mid"
+  },
+  "axis=z,finish=indigo,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/indigo/core_h"
+  },
+  "axis=z,finish=indigo,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/indigo/core_l"
+  },
+  "axis=z,finish=indigo,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/indigo/core_lh"
+  },
+  "axis=x,finish=navy,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/navy/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=navy,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/navy/core_h",
+   "y": 270
+  },
+  "axis=x,finish=navy,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/navy/core_l",
+   "y": 270
+  },
+  "axis=x,finish=navy,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/navy/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=navy,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/navy/core_mid"
+  },
+  "axis=z,finish=navy,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/navy/core_h"
+  },
+  "axis=z,finish=navy,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/navy/core_l"
+  },
+  "axis=z,finish=navy,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/navy/core_lh"
+  },
+  "axis=x,finish=slate,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/slate/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=slate,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/slate/core_h",
+   "y": 270
+  },
+  "axis=x,finish=slate,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/slate/core_l",
+   "y": 270
+  },
+  "axis=x,finish=slate,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/slate/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=slate,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/slate/core_mid"
+  },
+  "axis=z,finish=slate,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/slate/core_h"
+  },
+  "axis=z,finish=slate,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/slate/core_l"
+  },
+  "axis=z,finish=slate,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/slate/core_lh"
+  },
+  "axis=x,finish=olive,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/olive/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=olive,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/olive/core_h",
+   "y": 270
+  },
+  "axis=x,finish=olive,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/olive/core_l",
+   "y": 270
+  },
+  "axis=x,finish=olive,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/olive/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=olive,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/olive/core_mid"
+  },
+  "axis=z,finish=olive,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/olive/core_h"
+  },
+  "axis=z,finish=olive,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/olive/core_l"
+  },
+  "axis=z,finish=olive,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/olive/core_lh"
+  },
+  "axis=x,finish=amber,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/amber/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=amber,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/amber/core_h",
+   "y": 270
+  },
+  "axis=x,finish=amber,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/amber/core_l",
+   "y": 270
+  },
+  "axis=x,finish=amber,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/amber/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=amber,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/amber/core_mid"
+  },
+  "axis=z,finish=amber,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/amber/core_h"
+  },
+  "axis=z,finish=amber,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/amber/core_l"
+  },
+  "axis=z,finish=amber,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/amber/core_lh"
+  },
+  "axis=x,finish=beige,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/beige/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=beige,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/beige/core_h",
+   "y": 270
+  },
+  "axis=x,finish=beige,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/beige/core_l",
+   "y": 270
+  },
+  "axis=x,finish=beige,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/beige/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=beige,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/beige/core_mid"
+  },
+  "axis=z,finish=beige,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/beige/core_h"
+  },
+  "axis=z,finish=beige,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/beige/core_l"
+  },
+  "axis=z,finish=beige,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/beige/core_lh"
+  },
+  "axis=x,finish=teal,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/teal/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=teal,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/teal/core_h",
+   "y": 270
+  },
+  "axis=x,finish=teal,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/teal/core_l",
+   "y": 270
+  },
+  "axis=x,finish=teal,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/teal/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=teal,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/teal/core_mid"
+  },
+  "axis=z,finish=teal,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/teal/core_h"
+  },
+  "axis=z,finish=teal,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/teal/core_l"
+  },
+  "axis=z,finish=teal,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/teal/core_lh"
+  },
+  "axis=x,finish=mint,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/mint/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=mint,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/mint/core_h",
+   "y": 270
+  },
+  "axis=x,finish=mint,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/mint/core_l",
+   "y": 270
+  },
+  "axis=x,finish=mint,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/mint/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=mint,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/mint/core_mid"
+  },
+  "axis=z,finish=mint,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/mint/core_h"
+  },
+  "axis=z,finish=mint,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/mint/core_l"
+  },
+  "axis=z,finish=mint,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/mint/core_lh"
+  },
+  "axis=x,finish=aqua,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/aqua/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=aqua,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/aqua/core_h",
+   "y": 270
+  },
+  "axis=x,finish=aqua,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/aqua/core_l",
+   "y": 270
+  },
+  "axis=x,finish=aqua,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/aqua/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=aqua,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/aqua/core_mid"
+  },
+  "axis=z,finish=aqua,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/aqua/core_h"
+  },
+  "axis=z,finish=aqua,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/aqua/core_l"
+  },
+  "axis=z,finish=aqua,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/aqua/core_lh"
+  },
+  "axis=x,finish=verdant,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/verdant/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=verdant,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/verdant/core_h",
+   "y": 270
+  },
+  "axis=x,finish=verdant,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/verdant/core_l",
+   "y": 270
+  },
+  "axis=x,finish=verdant,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/verdant/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=verdant,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/verdant/core_mid"
+  },
+  "axis=z,finish=verdant,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/verdant/core_h"
+  },
+  "axis=z,finish=verdant,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/verdant/core_l"
+  },
+  "axis=z,finish=verdant,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/verdant/core_lh"
+  },
+  "axis=x,finish=forest,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/forest/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=forest,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/forest/core_h",
+   "y": 270
+  },
+  "axis=x,finish=forest,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/forest/core_l",
+   "y": 270
+  },
+  "axis=x,finish=forest,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/forest/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=forest,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/forest/core_mid"
+  },
+  "axis=z,finish=forest,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/forest/core_h"
+  },
+  "axis=z,finish=forest,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/forest/core_l"
+  },
+  "axis=z,finish=forest,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/forest/core_lh"
+  },
+  "axis=x,finish=ginger,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/ginger/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=ginger,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/ginger/core_h",
+   "y": 270
+  },
+  "axis=x,finish=ginger,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/ginger/core_l",
+   "y": 270
+  },
+  "axis=x,finish=ginger,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/ginger/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=ginger,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/ginger/core_mid"
+  },
+  "axis=z,finish=ginger,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/ginger/core_h"
+  },
+  "axis=z,finish=ginger,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/ginger/core_l"
+  },
+  "axis=z,finish=ginger,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/ginger/core_lh"
+  },
+  "axis=x,finish=tan,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/tan/core_mid",
+   "y": 270
+  },
+  "axis=x,finish=tan,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/tan/core_h",
+   "y": 270
+  },
+  "axis=x,finish=tan,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/tan/core_l",
+   "y": 270
+  },
+  "axis=x,finish=tan,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/tan/core_lh",
+   "y": 270
+  },
+  "axis=z,finish=tan,high_cap=false,low_cap=false": {
+   "model": "create_aviate:block/tanker/tan/core_mid"
+  },
+  "axis=z,finish=tan,high_cap=true,low_cap=false": {
+   "model": "create_aviate:block/tanker/tan/core_h"
+  },
+  "axis=z,finish=tan,high_cap=false,low_cap=true": {
+   "model": "create_aviate:block/tanker/tan/core_l"
+  },
+  "axis=z,finish=tan,high_cap=true,low_cap=true": {
+   "model": "create_aviate:block/tanker/tan/core_lh"
+  }
+ }
+}

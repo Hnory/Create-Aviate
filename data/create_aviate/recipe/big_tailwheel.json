@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "create_aviate:shown",
+   "feature": "landing_gear"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "P",
+  "C",
+  "W"
+ ],
+ "key": {
+  "P": {
+   "tag": "c:plates/iron"
+  },
+  "C": {
+   "item": "minecraft:chain"
+  },
+  "W": {
+   "item": "create_aviate:biplane_wheel"
+  }
+ },
+ "result": {
+  "id": "create_aviate:big_tailwheel"
+ }
+}

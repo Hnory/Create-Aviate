@@ -1,0 +1,18 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "create_aviate:item/paper_plane_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "create_aviate:item/paper_plane_sprite"
+    },
+    "ground": {
+      "parent": "create_aviate:item/paper_plane_sprite"
+    },
+    "fixed": {
+      "parent": "create_aviate:item/paper_plane_sprite"
+    }
+  }
+}

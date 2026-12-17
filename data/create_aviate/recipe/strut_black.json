@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_aviate:strut"
+    },
+    {
+      "item": "minecraft:black_dye"
+    }
+  ],
+  "result": {
+    "id": "create_aviate:strut",
+    "count": 1,
+    "components": {
+      "minecraft:base_color": "black"
+    }
+  }
+}

@@ -1,0 +1,369 @@
+{
+ "render_type": "minecraft:cutout",
+ "gui_light": "side",
+ "textures": {
+  "t": "create_aviate:item/leather_earmuffs",
+  "particle": "create_aviate:item/leather_earmuffs"
+ },
+ "elements": [
+  {
+   "from": [
+    12,
+    6,
+    6
+   ],
+   "to": [
+    14,
+    10,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12,
+      4,
+      10,
+      8
+     ],
+     "texture": "#t"
+    },
+    "east": {
+     "uv": [
+      16,
+      4,
+      12,
+      8
+     ],
+     "texture": "#t"
+    },
+    "south": {
+     "uv": [
+      10,
+      4,
+      12,
+      8
+     ],
+     "texture": "#t"
+    },
+    "west": {
+     "uv": [
+      10,
+      4,
+      6,
+      8
+     ],
+     "texture": "#t"
+    },
+    "up": {
+     "uv": [
+      10,
+      8,
+      12,
+      4
+     ],
+     "texture": "#t"
+    },
+    "down": {
+     "uv": [
+      10,
+      4,
+      12,
+      8
+     ],
+     "texture": "#t"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    9.55,
+    6.5
+   ],
+   "to": [
+    3,
+    12.55,
+    9.5
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0,
+      0,
+      3,
+      3
+     ],
+     "texture": "#t",
+     "rotation": 90
+    },
+    "west": {
+     "uv": [
+      3,
+      0,
+      6,
+      3
+     ],
+     "texture": "#t",
+     "rotation": 90
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    12.55,
+    6.5
+   ],
+   "to": [
+    13,
+    12.55,
+    9.5
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      13,
+      3,
+      3,
+      0
+     ],
+     "texture": "#t"
+    },
+    "down": {
+     "uv": [
+      13,
+      0,
+      3,
+      3
+     ],
+     "texture": "#t"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    6,
+    6
+   ],
+   "to": [
+    4,
+    10,
+    10
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10,
+      4,
+      12,
+      8
+     ],
+     "texture": "#t"
+    },
+    "east": {
+     "uv": [
+      6,
+      4,
+      10,
+      8
+     ],
+     "texture": "#t"
+    },
+    "south": {
+     "uv": [
+      12,
+      4,
+      10,
+      8
+     ],
+     "texture": "#t"
+    },
+    "west": {
+     "uv": [
+      12,
+      4,
+      16,
+      8
+     ],
+     "texture": "#t"
+    },
+    "up": {
+     "uv": [
+      12,
+      8,
+      10,
+      4
+     ],
+     "texture": "#t"
+    },
+    "down": {
+     "uv": [
+      12,
+      4,
+      10,
+      8
+     ],
+     "texture": "#t"
+    }
+   }
+  },
+  {
+   "from": [
+    13,
+    9.55,
+    6.5
+   ],
+   "to": [
+    13,
+    12.55,
+    9.5
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      3,
+      3,
+      6,
+      0
+     ],
+     "texture": "#t",
+     "rotation": 90
+    },
+    "west": {
+     "uv": [
+      0,
+      3,
+      3,
+      0
+     ],
+     "texture": "#t",
+     "rotation": 90
+    }
+   }
+  }
+ ],
+ "display": {
+  "head": {
+   "scale": [
+    1.6,
+    1.6,
+    1.6
+   ]
+  },
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    -0.01,
+    -0.86,
+    0
+   ],
+   "scale": [
+    0.846,
+    0.846,
+    0.846
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.55,
+    0.55,
+    0.55
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    1
+   ],
+   "scale": [
+    0.55,
+    0.55,
+    0.55
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    0,
+    4,
+    2
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -25
+   ],
+   "translation": [
+    0,
+    4,
+    2
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  }
+ }
+}

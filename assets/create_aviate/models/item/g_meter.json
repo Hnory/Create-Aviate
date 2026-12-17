@@ -1,0 +1,353 @@
+{
+ "textures": {
+  "face": "create_aviate:block/instruments/gauges/g_meter",
+  "gauge": "create_aviate:block/instruments/gauges/gauge",
+  "particle": "create_aviate:block/instruments/gauges/gauge"
+ },
+ "render_type": "minecraft:cutout",
+ "elements": [
+  {
+   "from": [
+    5.0,
+    7.05,
+    7.0
+   ],
+   "to": [
+    11.0,
+    7.05,
+    9.0
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      9,
+      5,
+      15,
+      3
+     ],
+     "texture": "#gauge"
+    }
+   }
+  },
+  {
+   "from": [
+    5.0,
+    7.05,
+    7.0
+   ],
+   "to": [
+    11.0,
+    7.05,
+    9.0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      9,
+      3,
+      15,
+      5
+     ],
+     "texture": "#gauge"
+    }
+   }
+  },
+  {
+   "from": [
+    6.0,
+    7.0,
+    6.0
+   ],
+   "to": [
+    10.0,
+    7.0,
+    10.0
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      11,
+      12,
+      15,
+      16
+     ],
+     "texture": "#gauge"
+    }
+   }
+  },
+  {
+   "from": [
+    6.0,
+    9.0,
+    6.0
+   ],
+   "to": [
+    10.0,
+    9.0,
+    10.0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      7.0,
+      7.0,
+      1.0,
+      1.0
+     ],
+     "texture": "#gauge"
+    }
+   }
+  },
+  {
+   "from": [
+    6.0,
+    7.0,
+    6.0
+   ],
+   "to": [
+    10.0,
+    9.0,
+    6.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2.0,
+      2.0,
+      6.0,
+      -0.0
+     ],
+     "texture": "#gauge"
+    }
+   }
+  },
+  {
+   "from": [
+    6.0,
+    7.0,
+    10.0
+   ],
+   "to": [
+    10.0,
+    9.0,
+    10.0
+   ],
+   "faces": {
+    "south": {
+     "uv": [
+      2.0,
+      6.0,
+      6.0,
+      8.0
+     ],
+     "texture": "#gauge"
+    }
+   }
+  },
+  {
+   "from": [
+    6.0,
+    7.0,
+    6.0
+   ],
+   "to": [
+    6.0,
+    9.0,
+    10.0
+   ],
+   "faces": {
+    "west": {
+     "uv": [
+      6.0,
+      2.0,
+      8.0,
+      6.0
+     ],
+     "texture": "#gauge",
+     "rotation": 90
+    }
+   }
+  },
+  {
+   "from": [
+    10.0,
+    7.0,
+    6.0
+   ],
+   "to": [
+    10.0,
+    9.0,
+    10.0
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      2.0,
+      2.0,
+      -0.0,
+      6.0
+     ],
+     "texture": "#gauge",
+     "rotation": 90
+    }
+   }
+  },
+  {
+   "from": [
+    6.0,
+    8.825,
+    6.0
+   ],
+   "to": [
+    10.0,
+    8.825,
+    10.0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      1.5,
+      9.5,
+      5.5,
+      13.5
+     ],
+     "texture": "#gauge"
+    }
+   }
+  },
+  {
+   "from": [
+    6.666666666666667,
+    8.85,
+    6.666666666666667
+   ],
+   "to": [
+    9.333333333333334,
+    8.85,
+    9.333333333333334
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#face",
+     "rotation": 180
+    }
+   }
+  },
+  {
+   "from": [
+    7.9,
+    8.9,
+    8.0
+   ],
+   "to": [
+    8.1,
+    8.9,
+    9.066666666666666
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      9,
+      8,
+      10,
+      12
+     ],
+     "texture": "#gauge"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    80,
+    10,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    2.2,
+    2.2,
+    2.2
+   ]
+  },
+  "ground": {
+   "rotation": [
+    80,
+    10,
+    0
+   ],
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    1.1,
+    1.1,
+    1.1
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.99,
+    0.99,
+    0.99
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    60,
+    -20,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.99,
+    0.99,
+    0.99
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    60,
+    -20,
+    0
+   ],
+   "translation": [
+    0,
+    3.5,
+    0
+   ],
+   "scale": [
+    0.99,
+    0.99,
+    0.99
+   ]
+  }
+ }
+}

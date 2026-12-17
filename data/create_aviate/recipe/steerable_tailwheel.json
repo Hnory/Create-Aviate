@@ -1,0 +1,21 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "create_aviate:shown",
+   "feature": "landing_gear"
+  }
+ ],
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "create_aviate:tailwheel"
+  },
+  {
+   "item": "minecraft:chain"
+  }
+ ],
+ "result": {
+  "id": "create_aviate:steerable_tailwheel"
+ }
+}

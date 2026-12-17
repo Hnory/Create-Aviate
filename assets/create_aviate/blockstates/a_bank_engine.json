@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "create_aviate:block/engines/a_bank_engine_particle" } }
+  ]
+}

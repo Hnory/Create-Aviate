@@ -1,0 +1,14 @@
+{
+  "textures": { "0": "minecraft:block/white_concrete", "particle": "minecraft:block/white_concrete" },
+  "elements": [{
+    "from": [0, -0.15, -0.15], "to": [2, 2.15, 2.15],
+    "faces": {
+      "north": { "uv": [0, 0, 2, 2], "texture": "#0" },
+      "east":  { "uv": [0, 0, 2, 2], "texture": "#0" },
+      "south": { "uv": [0, 0, 2, 2], "texture": "#0" },
+      "west":  { "uv": [0, 0, 2, 2], "texture": "#0" },
+      "up":    { "uv": [0, 0, 2, 2], "texture": "#0" },
+      "down":  { "uv": [0, 0, 2, 2], "texture": "#0" }
+    }
+  }]
+}

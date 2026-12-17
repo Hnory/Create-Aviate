@@ -1,0 +1,11 @@
+newmtl airframe_texture
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+neoforge_TintIndex 0
+map_Kd create_aviate:block/airframe_structure
+
+newmtl airframe_cover_texture
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+neoforge_TintIndex 0
+map_Kd create_aviate:block/airframe_cover

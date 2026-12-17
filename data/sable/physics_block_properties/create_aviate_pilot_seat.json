@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:pilot_seat",
+  "properties": {
+    "sable:mass": 0.3
+  }
+}

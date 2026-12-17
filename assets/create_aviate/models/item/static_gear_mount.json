@@ -1,0 +1,10 @@
+{
+  "parent": "create_aviate:block/static_gear_mount/complete",
+  "display": {
+    "gui": { "rotation": [30, 135, 0], "translation": [0, -3, 0], "scale": [0.358, 0.358, 0.358] },
+    "ground": { "translation": [0, 1, 0], "scale": [0.24, 0.24, 0.24] },
+    "fixed": { "rotation": [0, 180, 0], "translation": [0, -2, -2], "scale": [0.34, 0.34, 0.34] },
+    "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [0, -1, 0], "scale": [0.28, 0.28, 0.28] },
+    "thirdperson_righthand": { "rotation": [0, 45, 0], "translation": [0, -1, 1], "scale": [0.26, 0.26, 0.26] }
+  }
+}

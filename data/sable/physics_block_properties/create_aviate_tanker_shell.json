@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:tanker_shell",
+  "properties": {
+    "sable:mass": 0.4
+  }
+}

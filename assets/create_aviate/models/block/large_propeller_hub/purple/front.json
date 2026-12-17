@@ -1,0 +1,82 @@
+{
+ "textures": {
+  "t2": "create_aviate:block/aluminium/purple/large_propeller_hub",
+  "t1": "create_aviate:block/large_propeller_hub/steel",
+  "particle": "create_aviate:block/aluminium/purple/large_propeller_hub"
+ },
+ "elements": [
+  {
+   "from": [
+    2.5,
+    2.5,
+    2.9750000000000014
+   ],
+   "to": [
+    13.5,
+    13.5,
+    8.975
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.5,
+      0.5,
+      6.0,
+      6.0
+     ],
+     "texture": "#t2"
+    },
+    "east": {
+     "uv": [
+      0.5,
+      6.5,
+      6.0,
+      9.5
+     ],
+     "texture": "#t2",
+     "rotation": 90
+    },
+    "south": {
+     "uv": [
+      8.5,
+      8.5,
+      14.0,
+      14.0
+     ],
+     "texture": "#t2"
+    },
+    "west": {
+     "uv": [
+      0.5,
+      9.5,
+      6.0,
+      6.5
+     ],
+     "texture": "#t2",
+     "rotation": 90
+    },
+    "up": {
+     "uv": [
+      6.0,
+      9.5,
+      0.5,
+      6.5
+     ],
+     "texture": "#t2",
+     "rotation": 180
+    },
+    "down": {
+     "uv": [
+      6.0,
+      6.5,
+      0.5,
+      9.5
+     ],
+     "texture": "#t2",
+     "rotation": 180
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

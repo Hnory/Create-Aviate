@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": ["RRR", "DDD", "RRR"],
+  "key": {
+    "R": { "item": "minecraft:dried_kelp" },
+    "D": { "item": "minecraft:black_dye" }
+  },
+  "result": { "id": "create_aviate:fuel_hose", "count": 4 }
+}

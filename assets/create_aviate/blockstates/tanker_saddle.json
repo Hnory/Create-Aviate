@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "create_aviate:block/tanker_saddle"
+    },
+    "axis=z": {
+      "model": "create_aviate:block/tanker_saddle",
+      "y": 90
+    }
+  }
+}

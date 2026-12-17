@@ -1,0 +1,6 @@
+{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "create_aviate:item/copycat_airframe_cover"
+                 }
+}

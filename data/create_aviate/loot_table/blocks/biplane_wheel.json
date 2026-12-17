@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "create_aviate:blocks/biplane_wheel",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "create_aviate:biplane_wheel",
+     "functions": [
+      {
+       "function": "minecraft:copy_state",
+       "block": "create_aviate:biplane_wheel",
+       "properties": [
+        "style",
+        "finish"
+       ]
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ]
+  }
+ ]
+}

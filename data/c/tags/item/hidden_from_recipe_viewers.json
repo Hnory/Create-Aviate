@@ -1,0 +1,112 @@
+{
+  "values": [
+    {
+      "id": "create_aviate:landing_gear",
+      "required": false
+    },
+    {
+      "id": "create_aviate:landing_gear_wheel",
+      "required": false
+    },
+    {
+      "id": "create_aviate:gear_lights",
+      "required": false
+    },
+    {
+      "id": "create_aviate:floor_yoke",
+      "required": false
+    },
+    {
+      "id": "create_aviate:skywriter",
+      "required": false
+    },
+    {
+      "id": "create_aviate:skywriter_nozzle",
+      "required": false
+    },
+    {
+      "id": "create_aviate:tanker_saddle",
+      "required": false
+    },
+    {
+      "id": "create_aviate:paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:white_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:orange_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:magenta_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:light_blue_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:yellow_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:lime_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:pink_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:gray_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:light_gray_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:cyan_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:purple_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:blue_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:brown_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:green_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:red_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:black_paper_envelope",
+      "required": false
+    },
+    {
+      "id": "create_aviate:radiator",
+      "required": false
+    },
+    {
+      "id": "create_aviate:wing_radiator",
+      "required": false
+    },
+    {
+      "id": "create_aviate:cargo_parachute",
+      "required": false
+    }
+  ]
+}

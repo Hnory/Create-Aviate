@@ -1,0 +1,200 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "create_aviate:item/aviator_jacket"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "create_aviate:cushion": 1
+   },
+   "model": "create_aviate:item/aviator_jacket/white"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 2
+   },
+   "model": "create_aviate:item/aviator_jacket/orange"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 3
+   },
+   "model": "create_aviate:item/aviator_jacket/magenta"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 4
+   },
+   "model": "create_aviate:item/aviator_jacket/light_blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 5
+   },
+   "model": "create_aviate:item/aviator_jacket/yellow"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 6
+   },
+   "model": "create_aviate:item/aviator_jacket/lime"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 7
+   },
+   "model": "create_aviate:item/aviator_jacket/pink"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 8
+   },
+   "model": "create_aviate:item/aviator_jacket/gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 9
+   },
+   "model": "create_aviate:item/aviator_jacket/light_gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 10
+   },
+   "model": "create_aviate:item/aviator_jacket/cyan"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 11
+   },
+   "model": "create_aviate:item/aviator_jacket/purple"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 12
+   },
+   "model": "create_aviate:item/aviator_jacket/blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 13
+   },
+   "model": "create_aviate:item/aviator_jacket/brown"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 14
+   },
+   "model": "create_aviate:item/aviator_jacket/green"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 15
+   },
+   "model": "create_aviate:item/aviator_jacket/red"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 16
+   },
+   "model": "create_aviate:item/aviator_jacket/black"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 17
+   },
+   "model": "create_aviate:item/aviator_jacket/maroon"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 18
+   },
+   "model": "create_aviate:item/aviator_jacket/rose"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 19
+   },
+   "model": "create_aviate:item/aviator_jacket/coral"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 20
+   },
+   "model": "create_aviate:item/aviator_jacket/indigo"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 21
+   },
+   "model": "create_aviate:item/aviator_jacket/navy"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 22
+   },
+   "model": "create_aviate:item/aviator_jacket/slate"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 23
+   },
+   "model": "create_aviate:item/aviator_jacket/olive"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 24
+   },
+   "model": "create_aviate:item/aviator_jacket/amber"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 25
+   },
+   "model": "create_aviate:item/aviator_jacket/beige"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 26
+   },
+   "model": "create_aviate:item/aviator_jacket/teal"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 27
+   },
+   "model": "create_aviate:item/aviator_jacket/mint"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 28
+   },
+   "model": "create_aviate:item/aviator_jacket/aqua"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 29
+   },
+   "model": "create_aviate:item/aviator_jacket/verdant"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 30
+   },
+   "model": "create_aviate:item/aviator_jacket/forest"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 31
+   },
+   "model": "create_aviate:item/aviator_jacket/ginger"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 32
+   },
+   "model": "create_aviate:item/aviator_jacket/tan"
+  }
+ ]
+}

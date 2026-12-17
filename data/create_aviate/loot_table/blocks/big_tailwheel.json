@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "create_aviate:blocks/big_tailwheel",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "create_aviate:big_tailwheel"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ]
+  }
+ ]
+}

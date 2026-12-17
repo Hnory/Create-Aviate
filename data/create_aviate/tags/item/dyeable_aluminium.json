@@ -1,0 +1,820 @@
+{
+ "values": [
+  "create_aviate:fuel_drum",
+  "create_aviate:fuel_can",
+  "create_aviate:oil_can",
+  "create_aviate:catwalk",
+  "create_aviate:polished_aluminum",
+  "create_aviate:riveted_aluminum",
+  "create_aviate:annexed_polished_aluminum",
+  "create_aviate:annexed_riveted_aluminum",
+  "create_aviate:tanker",
+  "create_aviate:white_polished_aluminum",
+  "create_aviate:orange_polished_aluminum",
+  "create_aviate:magenta_polished_aluminum",
+  "create_aviate:light_blue_polished_aluminum",
+  "create_aviate:yellow_polished_aluminum",
+  "create_aviate:lime_polished_aluminum",
+  "create_aviate:pink_polished_aluminum",
+  "create_aviate:gray_polished_aluminum",
+  "create_aviate:light_gray_polished_aluminum",
+  "create_aviate:cyan_polished_aluminum",
+  "create_aviate:purple_polished_aluminum",
+  "create_aviate:blue_polished_aluminum",
+  "create_aviate:brown_polished_aluminum",
+  "create_aviate:green_polished_aluminum",
+  "create_aviate:red_polished_aluminum",
+  "create_aviate:black_polished_aluminum",
+  {
+   "id": "create_aviate:maroon_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_polished_aluminum",
+   "required": false
+  },
+  "create_aviate:white_riveted_aluminum",
+  "create_aviate:orange_riveted_aluminum",
+  "create_aviate:magenta_riveted_aluminum",
+  "create_aviate:light_blue_riveted_aluminum",
+  "create_aviate:yellow_riveted_aluminum",
+  "create_aviate:lime_riveted_aluminum",
+  "create_aviate:pink_riveted_aluminum",
+  "create_aviate:gray_riveted_aluminum",
+  "create_aviate:light_gray_riveted_aluminum",
+  "create_aviate:cyan_riveted_aluminum",
+  "create_aviate:purple_riveted_aluminum",
+  "create_aviate:blue_riveted_aluminum",
+  "create_aviate:brown_riveted_aluminum",
+  "create_aviate:green_riveted_aluminum",
+  "create_aviate:red_riveted_aluminum",
+  "create_aviate:black_riveted_aluminum",
+  {
+   "id": "create_aviate:maroon_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_riveted_aluminum",
+   "required": false
+  },
+  "create_aviate:white_annexed_polished_aluminum",
+  "create_aviate:orange_annexed_polished_aluminum",
+  "create_aviate:magenta_annexed_polished_aluminum",
+  "create_aviate:light_blue_annexed_polished_aluminum",
+  "create_aviate:yellow_annexed_polished_aluminum",
+  "create_aviate:lime_annexed_polished_aluminum",
+  "create_aviate:pink_annexed_polished_aluminum",
+  "create_aviate:gray_annexed_polished_aluminum",
+  "create_aviate:light_gray_annexed_polished_aluminum",
+  "create_aviate:cyan_annexed_polished_aluminum",
+  "create_aviate:purple_annexed_polished_aluminum",
+  "create_aviate:blue_annexed_polished_aluminum",
+  "create_aviate:brown_annexed_polished_aluminum",
+  "create_aviate:green_annexed_polished_aluminum",
+  "create_aviate:red_annexed_polished_aluminum",
+  "create_aviate:black_annexed_polished_aluminum",
+  {
+   "id": "create_aviate:maroon_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_annexed_polished_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_annexed_polished_aluminum",
+   "required": false
+  },
+  "create_aviate:white_annexed_riveted_aluminum",
+  "create_aviate:orange_annexed_riveted_aluminum",
+  "create_aviate:magenta_annexed_riveted_aluminum",
+  "create_aviate:light_blue_annexed_riveted_aluminum",
+  "create_aviate:yellow_annexed_riveted_aluminum",
+  "create_aviate:lime_annexed_riveted_aluminum",
+  "create_aviate:pink_annexed_riveted_aluminum",
+  "create_aviate:gray_annexed_riveted_aluminum",
+  "create_aviate:light_gray_annexed_riveted_aluminum",
+  "create_aviate:cyan_annexed_riveted_aluminum",
+  "create_aviate:purple_annexed_riveted_aluminum",
+  "create_aviate:blue_annexed_riveted_aluminum",
+  "create_aviate:brown_annexed_riveted_aluminum",
+  "create_aviate:green_annexed_riveted_aluminum",
+  "create_aviate:red_annexed_riveted_aluminum",
+  "create_aviate:black_annexed_riveted_aluminum",
+  {
+   "id": "create_aviate:maroon_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_annexed_riveted_aluminum",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_annexed_riveted_aluminum",
+   "required": false
+  },
+  "create_aviate:white_catwalk",
+  "create_aviate:orange_catwalk",
+  "create_aviate:magenta_catwalk",
+  "create_aviate:light_blue_catwalk",
+  "create_aviate:yellow_catwalk",
+  "create_aviate:lime_catwalk",
+  "create_aviate:pink_catwalk",
+  "create_aviate:gray_catwalk",
+  "create_aviate:light_gray_catwalk",
+  "create_aviate:cyan_catwalk",
+  "create_aviate:purple_catwalk",
+  "create_aviate:blue_catwalk",
+  "create_aviate:brown_catwalk",
+  "create_aviate:green_catwalk",
+  "create_aviate:red_catwalk",
+  "create_aviate:black_catwalk",
+  {
+   "id": "create_aviate:maroon_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_catwalk",
+   "required": false
+  },
+  "create_aviate:biplane_wheel",
+  "create_aviate:large_propeller_hub",
+  "create_aviate:riveted_aluminum_plating",
+  "create_aviate:white_riveted_aluminum_plating",
+  "create_aviate:orange_riveted_aluminum_plating",
+  "create_aviate:magenta_riveted_aluminum_plating",
+  "create_aviate:light_blue_riveted_aluminum_plating",
+  "create_aviate:yellow_riveted_aluminum_plating",
+  "create_aviate:lime_riveted_aluminum_plating",
+  "create_aviate:pink_riveted_aluminum_plating",
+  "create_aviate:gray_riveted_aluminum_plating",
+  "create_aviate:light_gray_riveted_aluminum_plating",
+  "create_aviate:cyan_riveted_aluminum_plating",
+  "create_aviate:purple_riveted_aluminum_plating",
+  "create_aviate:blue_riveted_aluminum_plating",
+  "create_aviate:brown_riveted_aluminum_plating",
+  "create_aviate:green_riveted_aluminum_plating",
+  "create_aviate:red_riveted_aluminum_plating",
+  "create_aviate:black_riveted_aluminum_plating",
+  {
+   "id": "create_aviate:maroon_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_riveted_aluminum_plating",
+   "required": false
+  },
+  "create_aviate:bolted_aluminum_plating",
+  "create_aviate:white_bolted_aluminum_plating",
+  "create_aviate:orange_bolted_aluminum_plating",
+  "create_aviate:magenta_bolted_aluminum_plating",
+  "create_aviate:light_blue_bolted_aluminum_plating",
+  "create_aviate:yellow_bolted_aluminum_plating",
+  "create_aviate:lime_bolted_aluminum_plating",
+  "create_aviate:pink_bolted_aluminum_plating",
+  "create_aviate:gray_bolted_aluminum_plating",
+  "create_aviate:light_gray_bolted_aluminum_plating",
+  "create_aviate:cyan_bolted_aluminum_plating",
+  "create_aviate:purple_bolted_aluminum_plating",
+  "create_aviate:blue_bolted_aluminum_plating",
+  "create_aviate:brown_bolted_aluminum_plating",
+  "create_aviate:green_bolted_aluminum_plating",
+  "create_aviate:red_bolted_aluminum_plating",
+  "create_aviate:black_bolted_aluminum_plating",
+  {
+   "id": "create_aviate:maroon_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_bolted_aluminum_plating",
+   "required": false
+  },
+  "create_aviate:annexed_riveted_aluminum_plating",
+  "create_aviate:white_annexed_riveted_aluminum_plating",
+  "create_aviate:orange_annexed_riveted_aluminum_plating",
+  "create_aviate:magenta_annexed_riveted_aluminum_plating",
+  "create_aviate:light_blue_annexed_riveted_aluminum_plating",
+  "create_aviate:yellow_annexed_riveted_aluminum_plating",
+  "create_aviate:lime_annexed_riveted_aluminum_plating",
+  "create_aviate:pink_annexed_riveted_aluminum_plating",
+  "create_aviate:gray_annexed_riveted_aluminum_plating",
+  "create_aviate:light_gray_annexed_riveted_aluminum_plating",
+  "create_aviate:cyan_annexed_riveted_aluminum_plating",
+  "create_aviate:purple_annexed_riveted_aluminum_plating",
+  "create_aviate:blue_annexed_riveted_aluminum_plating",
+  "create_aviate:brown_annexed_riveted_aluminum_plating",
+  "create_aviate:green_annexed_riveted_aluminum_plating",
+  "create_aviate:red_annexed_riveted_aluminum_plating",
+  "create_aviate:black_annexed_riveted_aluminum_plating",
+  {
+   "id": "create_aviate:maroon_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_annexed_riveted_aluminum_plating",
+   "required": false
+  },
+  "create_aviate:annexed_bolted_aluminum_plating",
+  "create_aviate:white_annexed_bolted_aluminum_plating",
+  "create_aviate:orange_annexed_bolted_aluminum_plating",
+  "create_aviate:magenta_annexed_bolted_aluminum_plating",
+  "create_aviate:light_blue_annexed_bolted_aluminum_plating",
+  "create_aviate:yellow_annexed_bolted_aluminum_plating",
+  "create_aviate:lime_annexed_bolted_aluminum_plating",
+  "create_aviate:pink_annexed_bolted_aluminum_plating",
+  "create_aviate:gray_annexed_bolted_aluminum_plating",
+  "create_aviate:light_gray_annexed_bolted_aluminum_plating",
+  "create_aviate:cyan_annexed_bolted_aluminum_plating",
+  "create_aviate:purple_annexed_bolted_aluminum_plating",
+  "create_aviate:blue_annexed_bolted_aluminum_plating",
+  "create_aviate:brown_annexed_bolted_aluminum_plating",
+  "create_aviate:green_annexed_bolted_aluminum_plating",
+  "create_aviate:red_annexed_bolted_aluminum_plating",
+  "create_aviate:black_annexed_bolted_aluminum_plating",
+  {
+   "id": "create_aviate:maroon_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_annexed_bolted_aluminum_plating",
+   "required": false
+  },
+  "create_aviate:aluminum_sheet",
+  "create_aviate:white_aluminum_sheet",
+  "create_aviate:orange_aluminum_sheet",
+  "create_aviate:magenta_aluminum_sheet",
+  "create_aviate:light_blue_aluminum_sheet",
+  "create_aviate:yellow_aluminum_sheet",
+  "create_aviate:lime_aluminum_sheet",
+  "create_aviate:pink_aluminum_sheet",
+  "create_aviate:gray_aluminum_sheet",
+  "create_aviate:light_gray_aluminum_sheet",
+  "create_aviate:cyan_aluminum_sheet",
+  "create_aviate:purple_aluminum_sheet",
+  "create_aviate:blue_aluminum_sheet",
+  "create_aviate:brown_aluminum_sheet",
+  "create_aviate:green_aluminum_sheet",
+  "create_aviate:red_aluminum_sheet",
+  "create_aviate:black_aluminum_sheet",
+  {
+   "id": "create_aviate:maroon_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_aluminum_sheet",
+   "required": false
+  }
+ ]
+}

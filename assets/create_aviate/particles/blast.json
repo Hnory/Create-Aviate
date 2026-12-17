@@ -1,0 +1,32 @@
+{
+  "textures": [
+    "minecraft:explosion_0",
+    "minecraft:explosion_1",
+    "minecraft:explosion_2",
+    "minecraft:explosion_3",
+    "minecraft:explosion_4",
+    "minecraft:explosion_5",
+    "minecraft:explosion_6",
+    "minecraft:explosion_7",
+    "minecraft:explosion_8",
+    "minecraft:explosion_9",
+    "minecraft:explosion_10",
+    "minecraft:explosion_11",
+    "minecraft:explosion_12",
+    "minecraft:explosion_13",
+    "minecraft:explosion_14",
+    "minecraft:explosion_15",
+    "minecraft:big_smoke_0",
+    "minecraft:big_smoke_1",
+    "minecraft:big_smoke_2",
+    "minecraft:big_smoke_3",
+    "minecraft:big_smoke_4",
+    "minecraft:big_smoke_5",
+    "minecraft:big_smoke_6",
+    "minecraft:big_smoke_7",
+    "minecraft:big_smoke_8",
+    "minecraft:big_smoke_9",
+    "minecraft:big_smoke_10",
+    "minecraft:big_smoke_11"
+  ]
+}

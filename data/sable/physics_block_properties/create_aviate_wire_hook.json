@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:wire_hook",
+  "properties": {
+    "sable:mass": 0.05
+  }
+}

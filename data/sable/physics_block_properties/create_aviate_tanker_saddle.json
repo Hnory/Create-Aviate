@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:tanker_saddle",
+  "properties": {
+    "sable:mass": 0.3
+  }
+}

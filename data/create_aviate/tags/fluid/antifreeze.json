@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "create_aviate:antifreeze",
+    "create_aviate:flowing_antifreeze"
+  ]
+}

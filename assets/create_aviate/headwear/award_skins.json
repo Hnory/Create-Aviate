@@ -1,0 +1,10 @@
+{
+  "_how": "name it in an anvil to wear it. key = the name, skin = textures/headwear/skins/aviator_cap_<skin>.png, tooltip = the line under the name",
+  "Hatchétte": { "skin": "hth", "tooltip": "Now in judiciary black" },
+  "Nikki": { "skin": "nki", "tooltip": "#1 Prize Mascot" },
+  "Caddy": { "skin": "cad", "tooltip": "First Archivist" },
+  "Gully": { "skin": "gul", "tooltip": "No.1 researcher" },
+  "Cryssy": { "skin": "cry", "tooltip": "Senior Archivist" },
+  "Caspeir": { "skin": "csp", "tooltip": "The Creator" },
+  "Hatchi": { "skin": "can", "tooltip": "#1 Patriot" }
+}

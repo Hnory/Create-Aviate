@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:landing_gear",
+  "properties": {
+    "sable:mass": 0.6
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "create_aviate:wing_lights",
+    "create_aviate:wing_corner_lights",
+    "create_aviate:scarf"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:tailwheel",
+  "properties": {
+    "sable:mass": 0.2
+  }
+}

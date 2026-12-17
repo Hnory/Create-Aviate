@@ -1,0 +1,499 @@
+{
+ "variants": {
+  "facing=north,finish=natural": {
+   "model": "create_aviate:block/oil_can/natural"
+  },
+  "facing=north,finish=white": {
+   "model": "create_aviate:block/oil_can/white"
+  },
+  "facing=north,finish=orange": {
+   "model": "create_aviate:block/oil_can/orange"
+  },
+  "facing=north,finish=magenta": {
+   "model": "create_aviate:block/oil_can/magenta"
+  },
+  "facing=north,finish=light_blue": {
+   "model": "create_aviate:block/oil_can/light_blue"
+  },
+  "facing=north,finish=yellow": {
+   "model": "create_aviate:block/oil_can/yellow"
+  },
+  "facing=north,finish=lime": {
+   "model": "create_aviate:block/oil_can/lime"
+  },
+  "facing=north,finish=pink": {
+   "model": "create_aviate:block/oil_can/pink"
+  },
+  "facing=north,finish=gray": {
+   "model": "create_aviate:block/oil_can/gray"
+  },
+  "facing=north,finish=light_gray": {
+   "model": "create_aviate:block/oil_can/light_gray"
+  },
+  "facing=north,finish=cyan": {
+   "model": "create_aviate:block/oil_can/cyan"
+  },
+  "facing=north,finish=purple": {
+   "model": "create_aviate:block/oil_can/purple"
+  },
+  "facing=north,finish=blue": {
+   "model": "create_aviate:block/oil_can/blue"
+  },
+  "facing=north,finish=brown": {
+   "model": "create_aviate:block/oil_can/brown"
+  },
+  "facing=north,finish=green": {
+   "model": "create_aviate:block/oil_can/green"
+  },
+  "facing=north,finish=red": {
+   "model": "create_aviate:block/oil_can/red"
+  },
+  "facing=north,finish=black": {
+   "model": "create_aviate:block/oil_can/black"
+  },
+  "facing=north,finish=maroon": {
+   "model": "create_aviate:block/oil_can/maroon"
+  },
+  "facing=north,finish=rose": {
+   "model": "create_aviate:block/oil_can/rose"
+  },
+  "facing=north,finish=coral": {
+   "model": "create_aviate:block/oil_can/coral"
+  },
+  "facing=north,finish=indigo": {
+   "model": "create_aviate:block/oil_can/indigo"
+  },
+  "facing=north,finish=navy": {
+   "model": "create_aviate:block/oil_can/navy"
+  },
+  "facing=north,finish=slate": {
+   "model": "create_aviate:block/oil_can/slate"
+  },
+  "facing=north,finish=olive": {
+   "model": "create_aviate:block/oil_can/olive"
+  },
+  "facing=north,finish=amber": {
+   "model": "create_aviate:block/oil_can/amber"
+  },
+  "facing=north,finish=beige": {
+   "model": "create_aviate:block/oil_can/beige"
+  },
+  "facing=north,finish=teal": {
+   "model": "create_aviate:block/oil_can/teal"
+  },
+  "facing=north,finish=mint": {
+   "model": "create_aviate:block/oil_can/mint"
+  },
+  "facing=north,finish=aqua": {
+   "model": "create_aviate:block/oil_can/aqua"
+  },
+  "facing=north,finish=verdant": {
+   "model": "create_aviate:block/oil_can/verdant"
+  },
+  "facing=north,finish=forest": {
+   "model": "create_aviate:block/oil_can/forest"
+  },
+  "facing=north,finish=ginger": {
+   "model": "create_aviate:block/oil_can/ginger"
+  },
+  "facing=north,finish=tan": {
+   "model": "create_aviate:block/oil_can/tan"
+  },
+  "facing=east,finish=natural": {
+   "model": "create_aviate:block/oil_can/natural",
+   "y": 90
+  },
+  "facing=east,finish=white": {
+   "model": "create_aviate:block/oil_can/white",
+   "y": 90
+  },
+  "facing=east,finish=orange": {
+   "model": "create_aviate:block/oil_can/orange",
+   "y": 90
+  },
+  "facing=east,finish=magenta": {
+   "model": "create_aviate:block/oil_can/magenta",
+   "y": 90
+  },
+  "facing=east,finish=light_blue": {
+   "model": "create_aviate:block/oil_can/light_blue",
+   "y": 90
+  },
+  "facing=east,finish=yellow": {
+   "model": "create_aviate:block/oil_can/yellow",
+   "y": 90
+  },
+  "facing=east,finish=lime": {
+   "model": "create_aviate:block/oil_can/lime",
+   "y": 90
+  },
+  "facing=east,finish=pink": {
+   "model": "create_aviate:block/oil_can/pink",
+   "y": 90
+  },
+  "facing=east,finish=gray": {
+   "model": "create_aviate:block/oil_can/gray",
+   "y": 90
+  },
+  "facing=east,finish=light_gray": {
+   "model": "create_aviate:block/oil_can/light_gray",
+   "y": 90
+  },
+  "facing=east,finish=cyan": {
+   "model": "create_aviate:block/oil_can/cyan",
+   "y": 90
+  },
+  "facing=east,finish=purple": {
+   "model": "create_aviate:block/oil_can/purple",
+   "y": 90
+  },
+  "facing=east,finish=blue": {
+   "model": "create_aviate:block/oil_can/blue",
+   "y": 90
+  },
+  "facing=east,finish=brown": {
+   "model": "create_aviate:block/oil_can/brown",
+   "y": 90
+  },
+  "facing=east,finish=green": {
+   "model": "create_aviate:block/oil_can/green",
+   "y": 90
+  },
+  "facing=east,finish=red": {
+   "model": "create_aviate:block/oil_can/red",
+   "y": 90
+  },
+  "facing=east,finish=black": {
+   "model": "create_aviate:block/oil_can/black",
+   "y": 90
+  },
+  "facing=east,finish=maroon": {
+   "model": "create_aviate:block/oil_can/maroon",
+   "y": 90
+  },
+  "facing=east,finish=rose": {
+   "model": "create_aviate:block/oil_can/rose",
+   "y": 90
+  },
+  "facing=east,finish=coral": {
+   "model": "create_aviate:block/oil_can/coral",
+   "y": 90
+  },
+  "facing=east,finish=indigo": {
+   "model": "create_aviate:block/oil_can/indigo",
+   "y": 90
+  },
+  "facing=east,finish=navy": {
+   "model": "create_aviate:block/oil_can/navy",
+   "y": 90
+  },
+  "facing=east,finish=slate": {
+   "model": "create_aviate:block/oil_can/slate",
+   "y": 90
+  },
+  "facing=east,finish=olive": {
+   "model": "create_aviate:block/oil_can/olive",
+   "y": 90
+  },
+  "facing=east,finish=amber": {
+   "model": "create_aviate:block/oil_can/amber",
+   "y": 90
+  },
+  "facing=east,finish=beige": {
+   "model": "create_aviate:block/oil_can/beige",
+   "y": 90
+  },
+  "facing=east,finish=teal": {
+   "model": "create_aviate:block/oil_can/teal",
+   "y": 90
+  },
+  "facing=east,finish=mint": {
+   "model": "create_aviate:block/oil_can/mint",
+   "y": 90
+  },
+  "facing=east,finish=aqua": {
+   "model": "create_aviate:block/oil_can/aqua",
+   "y": 90
+  },
+  "facing=east,finish=verdant": {
+   "model": "create_aviate:block/oil_can/verdant",
+   "y": 90
+  },
+  "facing=east,finish=forest": {
+   "model": "create_aviate:block/oil_can/forest",
+   "y": 90
+  },
+  "facing=east,finish=ginger": {
+   "model": "create_aviate:block/oil_can/ginger",
+   "y": 90
+  },
+  "facing=east,finish=tan": {
+   "model": "create_aviate:block/oil_can/tan",
+   "y": 90
+  },
+  "facing=south,finish=natural": {
+   "model": "create_aviate:block/oil_can/natural",
+   "y": 180
+  },
+  "facing=south,finish=white": {
+   "model": "create_aviate:block/oil_can/white",
+   "y": 180
+  },
+  "facing=south,finish=orange": {
+   "model": "create_aviate:block/oil_can/orange",
+   "y": 180
+  },
+  "facing=south,finish=magenta": {
+   "model": "create_aviate:block/oil_can/magenta",
+   "y": 180
+  },
+  "facing=south,finish=light_blue": {
+   "model": "create_aviate:block/oil_can/light_blue",
+   "y": 180
+  },
+  "facing=south,finish=yellow": {
+   "model": "create_aviate:block/oil_can/yellow",
+   "y": 180
+  },
+  "facing=south,finish=lime": {
+   "model": "create_aviate:block/oil_can/lime",
+   "y": 180
+  },
+  "facing=south,finish=pink": {
+   "model": "create_aviate:block/oil_can/pink",
+   "y": 180
+  },
+  "facing=south,finish=gray": {
+   "model": "create_aviate:block/oil_can/gray",
+   "y": 180
+  },
+  "facing=south,finish=light_gray": {
+   "model": "create_aviate:block/oil_can/light_gray",
+   "y": 180
+  },
+  "facing=south,finish=cyan": {
+   "model": "create_aviate:block/oil_can/cyan",
+   "y": 180
+  },
+  "facing=south,finish=purple": {
+   "model": "create_aviate:block/oil_can/purple",
+   "y": 180
+  },
+  "facing=south,finish=blue": {
+   "model": "create_aviate:block/oil_can/blue",
+   "y": 180
+  },
+  "facing=south,finish=brown": {
+   "model": "create_aviate:block/oil_can/brown",
+   "y": 180
+  },
+  "facing=south,finish=green": {
+   "model": "create_aviate:block/oil_can/green",
+   "y": 180
+  },
+  "facing=south,finish=red": {
+   "model": "create_aviate:block/oil_can/red",
+   "y": 180
+  },
+  "facing=south,finish=black": {
+   "model": "create_aviate:block/oil_can/black",
+   "y": 180
+  },
+  "facing=south,finish=maroon": {
+   "model": "create_aviate:block/oil_can/maroon",
+   "y": 180
+  },
+  "facing=south,finish=rose": {
+   "model": "create_aviate:block/oil_can/rose",
+   "y": 180
+  },
+  "facing=south,finish=coral": {
+   "model": "create_aviate:block/oil_can/coral",
+   "y": 180
+  },
+  "facing=south,finish=indigo": {
+   "model": "create_aviate:block/oil_can/indigo",
+   "y": 180
+  },
+  "facing=south,finish=navy": {
+   "model": "create_aviate:block/oil_can/navy",
+   "y": 180
+  },
+  "facing=south,finish=slate": {
+   "model": "create_aviate:block/oil_can/slate",
+   "y": 180
+  },
+  "facing=south,finish=olive": {
+   "model": "create_aviate:block/oil_can/olive",
+   "y": 180
+  },
+  "facing=south,finish=amber": {
+   "model": "create_aviate:block/oil_can/amber",
+   "y": 180
+  },
+  "facing=south,finish=beige": {
+   "model": "create_aviate:block/oil_can/beige",
+   "y": 180
+  },
+  "facing=south,finish=teal": {
+   "model": "create_aviate:block/oil_can/teal",
+   "y": 180
+  },
+  "facing=south,finish=mint": {
+   "model": "create_aviate:block/oil_can/mint",
+   "y": 180
+  },
+  "facing=south,finish=aqua": {
+   "model": "create_aviate:block/oil_can/aqua",
+   "y": 180
+  },
+  "facing=south,finish=verdant": {
+   "model": "create_aviate:block/oil_can/verdant",
+   "y": 180
+  },
+  "facing=south,finish=forest": {
+   "model": "create_aviate:block/oil_can/forest",
+   "y": 180
+  },
+  "facing=south,finish=ginger": {
+   "model": "create_aviate:block/oil_can/ginger",
+   "y": 180
+  },
+  "facing=south,finish=tan": {
+   "model": "create_aviate:block/oil_can/tan",
+   "y": 180
+  },
+  "facing=west,finish=natural": {
+   "model": "create_aviate:block/oil_can/natural",
+   "y": 270
+  },
+  "facing=west,finish=white": {
+   "model": "create_aviate:block/oil_can/white",
+   "y": 270
+  },
+  "facing=west,finish=orange": {
+   "model": "create_aviate:block/oil_can/orange",
+   "y": 270
+  },
+  "facing=west,finish=magenta": {
+   "model": "create_aviate:block/oil_can/magenta",
+   "y": 270
+  },
+  "facing=west,finish=light_blue": {
+   "model": "create_aviate:block/oil_can/light_blue",
+   "y": 270
+  },
+  "facing=west,finish=yellow": {
+   "model": "create_aviate:block/oil_can/yellow",
+   "y": 270
+  },
+  "facing=west,finish=lime": {
+   "model": "create_aviate:block/oil_can/lime",
+   "y": 270
+  },
+  "facing=west,finish=pink": {
+   "model": "create_aviate:block/oil_can/pink",
+   "y": 270
+  },
+  "facing=west,finish=gray": {
+   "model": "create_aviate:block/oil_can/gray",
+   "y": 270
+  },
+  "facing=west,finish=light_gray": {
+   "model": "create_aviate:block/oil_can/light_gray",
+   "y": 270
+  },
+  "facing=west,finish=cyan": {
+   "model": "create_aviate:block/oil_can/cyan",
+   "y": 270
+  },
+  "facing=west,finish=purple": {
+   "model": "create_aviate:block/oil_can/purple",
+   "y": 270
+  },
+  "facing=west,finish=blue": {
+   "model": "create_aviate:block/oil_can/blue",
+   "y": 270
+  },
+  "facing=west,finish=brown": {
+   "model": "create_aviate:block/oil_can/brown",
+   "y": 270
+  },
+  "facing=west,finish=green": {
+   "model": "create_aviate:block/oil_can/green",
+   "y": 270
+  },
+  "facing=west,finish=red": {
+   "model": "create_aviate:block/oil_can/red",
+   "y": 270
+  },
+  "facing=west,finish=black": {
+   "model": "create_aviate:block/oil_can/black",
+   "y": 270
+  },
+  "facing=west,finish=maroon": {
+   "model": "create_aviate:block/oil_can/maroon",
+   "y": 270
+  },
+  "facing=west,finish=rose": {
+   "model": "create_aviate:block/oil_can/rose",
+   "y": 270
+  },
+  "facing=west,finish=coral": {
+   "model": "create_aviate:block/oil_can/coral",
+   "y": 270
+  },
+  "facing=west,finish=indigo": {
+   "model": "create_aviate:block/oil_can/indigo",
+   "y": 270
+  },
+  "facing=west,finish=navy": {
+   "model": "create_aviate:block/oil_can/navy",
+   "y": 270
+  },
+  "facing=west,finish=slate": {
+   "model": "create_aviate:block/oil_can/slate",
+   "y": 270
+  },
+  "facing=west,finish=olive": {
+   "model": "create_aviate:block/oil_can/olive",
+   "y": 270
+  },
+  "facing=west,finish=amber": {
+   "model": "create_aviate:block/oil_can/amber",
+   "y": 270
+  },
+  "facing=west,finish=beige": {
+   "model": "create_aviate:block/oil_can/beige",
+   "y": 270
+  },
+  "facing=west,finish=teal": {
+   "model": "create_aviate:block/oil_can/teal",
+   "y": 270
+  },
+  "facing=west,finish=mint": {
+   "model": "create_aviate:block/oil_can/mint",
+   "y": 270
+  },
+  "facing=west,finish=aqua": {
+   "model": "create_aviate:block/oil_can/aqua",
+   "y": 270
+  },
+  "facing=west,finish=verdant": {
+   "model": "create_aviate:block/oil_can/verdant",
+   "y": 270
+  },
+  "facing=west,finish=forest": {
+   "model": "create_aviate:block/oil_can/forest",
+   "y": 270
+  },
+  "facing=west,finish=ginger": {
+   "model": "create_aviate:block/oil_can/ginger",
+   "y": 270
+  },
+  "facing=west,finish=tan": {
+   "model": "create_aviate:block/oil_can/tan",
+   "y": 270
+  }
+ }
+}

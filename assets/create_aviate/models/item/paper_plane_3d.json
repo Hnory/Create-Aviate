@@ -1,0 +1,26 @@
+{
+  "parent": "create_aviate:block/paper_plane",
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [0, 7.75, 5]
+    },
+    "thirdperson_lefthand": {
+      "translation": [0, 7.75, 5]
+    },
+    "firstperson_righthand": {
+      "rotation": [-2, 9, 8],
+      "translation": [4.25, 13.25, 1],
+      "scale": [2.07, 2.07, 2.07]
+    },
+    "firstperson_lefthand": {
+      "rotation": [-2, 9, 8],
+      "translation": [4.25, 13.25, 1],
+      "scale": [2.07, 2.07, 2.07]
+    },
+    "head": {
+      "rotation": [-112.65, -77.53, -90.33],
+      "translation": [-12.75, 17.5, -4.5],
+      "scale": [1.46, 1.46, 1.46]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "pack": "create_aviate:block/parachute_pack",
+    "particle": "create_aviate:block/parachute_pack"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        3,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pack"
+        },
+        "south": {
+          "texture": "#pack"
+        },
+        "east": {
+          "texture": "#pack"
+        },
+        "west": {
+          "texture": "#pack"
+        },
+        "up": {
+          "texture": "#pack"
+        },
+        "down": {
+          "texture": "#pack"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "textures": {
+  "t": "create_aviate:block/instruments/gauges/gauge",
+  "particle": "create_aviate:block/instruments/gauges/gauge"
+ },
+ "render_type": "minecraft:cutout",
+ "elements": [
+  {
+   "from": [
+    -0.12,
+    0,
+    -0.35
+   ],
+   "to": [
+    0.12,
+    0,
+    1.55
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      9,
+      8,
+      10,
+      12
+     ],
+     "texture": "#t"
+    }
+   }
+  }
+ ]
+}

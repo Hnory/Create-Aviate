@@ -1,0 +1,11 @@
+{
+  "parent": "create_aviate:block/instruments/compass_complete",
+  "_comment": "The mesh is centred on the block centre by Import-PanelInstruments.ps1, so nothing here translates it. The scale is what Test-InventorySizes measured as fitting a slot.",
+  "display": {
+    "gui": { "rotation": [80, 10, 0], "translation": [0, 0, 0], "scale": [1.65, 1.65, 1.65] },
+    "ground": { "rotation": [80, 10, 0], "translation": [0, 2, 0], "scale": [0.825, 0.825, 0.825] },
+    "fixed": { "rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [0.99, 0.99, 0.99] },
+    "firstperson_righthand": { "rotation": [60, -20, 0], "translation": [0, 3, 0], "scale": [0.99, 0.99, 0.99] },
+    "thirdperson_righthand": { "rotation": [60, -20, 0], "translation": [0, 3.5, 0], "scale": [0.99, 0.99, 0.99] }
+  }
+}

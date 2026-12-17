@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ritchiesfirearmengine"
+    },
+    {
+      "type": "create_aviate:guns_on"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "combat",
+  "pattern": [
+    "  P",
+    "IBI",
+    "III"
+  ],
+  "key": {
+    "P": {
+      "item": "create:fluid_pipe"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "B": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "id": "create_aviate:aircraft_machine_gun",
+    "count": 1
+  }
+}

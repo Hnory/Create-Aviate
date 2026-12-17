@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:cargo_parachute",
+  "properties": {
+    "sable:mass": 0.2
+  }
+}

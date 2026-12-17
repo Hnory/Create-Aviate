@@ -1,0 +1,10 @@
+{
+  "parent": "create_aviate:block/turboprop_engine/complete",
+  "display": {
+    "gui": { "rotation": [30, 225, 0], "translation": [1.94, -0.08, 2.2], "scale": [0.342, 0.342, 0.342] },
+    "ground": { "translation": [0, 2, 0], "scale": [0.25, 0.25, 0.25] },
+    "fixed": { "rotation": [0, 180, 0], "translation": [0, 0, -3], "scale": [0.38, 0.38, 0.38] },
+    "firstperson_righthand": { "rotation": [0, 90, 0], "translation": [-17, -4.48, -11.48], "scale": [1, 1, 1] },
+    "thirdperson_righthand": { "rotation": [0, 90, 0], "translation": [-14.04, 3, 0], "scale": [1, 1, 1] }
+  }
+}

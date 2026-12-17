@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:propeller_mount",
+  "properties": {
+    "sable:mass": 0.4
+  }
+}

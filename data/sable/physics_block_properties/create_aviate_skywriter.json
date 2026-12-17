@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:skywriter",
+  "properties": {
+    "sable:mass": 0.2
+  }
+}

@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "minecraft:paper"}, {"item": "minecraft:ink_sac"}, {"item": "minecraft:feather"}], "result": {"id": "create_aviate:airfoil_diagram", "count": 1}}

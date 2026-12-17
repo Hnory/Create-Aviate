@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_aviate:shown",
+      "feature": "cargo_parachute"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "S S",
+    " C "
+  ],
+  "key": {
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "S": {
+      "item": "minecraft:string"
+    },
+    "C": {
+      "item": "minecraft:chest"
+    }
+  },
+  "result": {
+    "id": "create_aviate:cargo_parachute"
+  }
+}

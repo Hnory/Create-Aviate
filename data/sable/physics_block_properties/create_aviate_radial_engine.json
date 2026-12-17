@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:radial_engine",
+  "properties": {
+    "sable:mass": 1.5
+  }
+}

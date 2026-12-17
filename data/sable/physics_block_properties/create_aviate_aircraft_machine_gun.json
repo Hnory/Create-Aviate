@@ -1,0 +1,6 @@
+{
+  "selector": "#create_aviate:aircraft_guns",
+  "properties": {
+    "sable:mass": 0.5
+  }
+}

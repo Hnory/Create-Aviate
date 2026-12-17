@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_aviate:spar"
+    },
+    {
+      "item": "minecraft:cyan_dye"
+    }
+  ],
+  "result": {
+    "id": "create_aviate:spar",
+    "count": 1,
+    "components": {
+      "minecraft:base_color": "cyan"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+newmtl a12_engine
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/a12_engine
+
+newmtl a18_engine
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/a18_engine
+
+newmtl a6_engine
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/a6_engine
+
+newmtl boxer
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/boxer
+
+newmtl boxer2
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/boxer2
+
+newmtl boxer6
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/boxer6
+
+newmtl i4_engine
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/i4_engine
+
+newmtl inline_engine
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/inline_engine
+
+newmtl inline8
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/inline8
+
+newmtl large_spoked_engine
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/large_spoked_engine
+
+newmtl spoked_engine
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/spoked_engine
+
+newmtl v12_engine
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/v12_engine
+
+newmtl v18
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/v18
+
+newmtl v6_engine
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/engines/v6_engine
+

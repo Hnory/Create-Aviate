@@ -1,0 +1,32 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "create_aviate:shown",
+   "feature": "landing_gear"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  " A ",
+  "KPK",
+  " W "
+ ],
+ "key": {
+  "A": {
+   "item": "create:andesite_casing"
+  },
+  "K": {
+   "tag": "c:plates/iron"
+  },
+  "P": {
+   "item": "minecraft:piston"
+  },
+  "W": {
+   "item": "create_aviate:biplane_wheel"
+  }
+ },
+ "result": {
+  "id": "create_aviate:landing_gear"
+ }
+}

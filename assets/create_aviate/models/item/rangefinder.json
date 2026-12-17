@@ -1,0 +1,212 @@
+{
+ "loader": "neoforge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "parent": "create_aviate:item/rangefinder_in_hand"
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "create_aviate:item/rangefinder_sprite"
+  },
+  "ground": {
+   "parent": "create_aviate:item/rangefinder_sprite"
+  },
+  "fixed": {
+   "parent": "create_aviate:item/rangefinder_sprite"
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "create_aviate:paint": 0.015625
+   },
+   "model": "create_aviate:item/rangefinder_amber"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.03125
+   },
+   "model": "create_aviate:item/rangefinder_aqua"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.046875
+   },
+   "model": "create_aviate:item/rangefinder_beige"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.0625
+   },
+   "model": "create_aviate:item/rangefinder_black"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.078125
+   },
+   "model": "create_aviate:item/rangefinder_blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.09375
+   },
+   "model": "create_aviate:item/rangefinder_brown"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.109375
+   },
+   "model": "create_aviate:item/rangefinder_coral"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.125
+   },
+   "model": "create_aviate:item/rangefinder_cyan"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.140625
+   },
+   "model": "create_aviate:item/rangefinder_forest"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.15625
+   },
+   "model": "create_aviate:item/rangefinder_ginger"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.171875
+   },
+   "model": "create_aviate:item/rangefinder_gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.1875
+   },
+   "model": "create_aviate:item/rangefinder_green"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.203125
+   },
+   "model": "create_aviate:item/rangefinder_indigo"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.21875
+   },
+   "model": "create_aviate:item/rangefinder_light_blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.234375
+   },
+   "model": "create_aviate:item/rangefinder_light_gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.25
+   },
+   "model": "create_aviate:item/rangefinder_lime"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.265625
+   },
+   "model": "create_aviate:item/rangefinder_magenta"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.28125
+   },
+   "model": "create_aviate:item/rangefinder_maroon"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.296875
+   },
+   "model": "create_aviate:item/rangefinder_mint"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.3125
+   },
+   "model": "create_aviate:item/rangefinder_navy"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.328125
+   },
+   "model": "create_aviate:item/rangefinder_olive"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.34375
+   },
+   "model": "create_aviate:item/rangefinder_orange"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.359375
+   },
+   "model": "create_aviate:item/rangefinder_pink"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.375
+   },
+   "model": "create_aviate:item/rangefinder_purple"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.390625
+   },
+   "model": "create_aviate:item/rangefinder_red"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.40625
+   },
+   "model": "create_aviate:item/rangefinder_rose"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.421875
+   },
+   "model": "create_aviate:item/rangefinder_slate"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.4375
+   },
+   "model": "create_aviate:item/rangefinder_tan"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.453125
+   },
+   "model": "create_aviate:item/rangefinder_teal"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.46875
+   },
+   "model": "create_aviate:item/rangefinder_verdant"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.484375
+   },
+   "model": "create_aviate:item/rangefinder_white"
+  },
+  {
+   "predicate": {
+    "create_aviate:paint": 0.5
+   },
+   "model": "create_aviate:item/rangefinder_yellow"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dashpanels"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "dashpanels:panel_link"
+    }
+  ],
+  "result": {
+    "id": "create_aviate:pocket_panel_link",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "parent": "create_aviate:item/landing_gear/s1",
+ "overrides": [
+  {
+   "predicate": {
+    "create_aviate:style": 1.0
+   },
+   "model": "create_aviate:item/landing_gear/s2"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 2.0
+   },
+   "model": "create_aviate:item/landing_gear/s3"
+  }
+ ]
+}

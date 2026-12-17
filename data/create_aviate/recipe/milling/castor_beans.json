@@ -1,0 +1,18 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "create_aviate:castor_beans"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "create_aviate:crushed_castor"
+    },
+    {
+      "chance": 0.25,
+      "id": "create_aviate:crushed_castor"
+    }
+  ]
+}

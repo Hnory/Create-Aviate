@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:beacon_light",
+  "properties": {
+    "sable:mass": 0.1
+  }
+}

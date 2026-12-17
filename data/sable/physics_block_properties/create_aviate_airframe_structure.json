@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:airframe_structure",
+  "properties": {
+    "sable:mass": 0.2
+  }
+}

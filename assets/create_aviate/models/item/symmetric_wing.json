@@ -1,0 +1,6 @@
+{
+  "parent":"builtin/entity",
+  "display":{"gui":{"rotation":[30,315,0],"scale":[0.625,0.625,0.625]},"ground":{"scale":[0.5,0.5,0.5]},
+    "firstperson_righthand":{"rotation":[0,45,0],"scale":[0.65,0.65,0.65]},
+    "thirdperson_righthand":{"rotation":[0,45,0],"scale":[0.55,0.55,0.55]}}
+}

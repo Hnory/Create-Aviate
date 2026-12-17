@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:large_radial_engine",
+  "properties": {
+    "sable:mass": 7.0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "create_aviate:ballooneers_hat"
+    },
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "minecraft:netherite_scrap"
+    }
+  ],
+  "result": {
+    "id": "create_aviate:aviator_cap",
+    "count": 1
+  }
+}

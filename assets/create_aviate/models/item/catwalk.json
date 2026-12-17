@@ -1,0 +1,197 @@
+{
+ "parent": "create_aviate:block/aluminium/natural/catwalk",
+ "overrides": [
+  {
+   "predicate": {
+    "create_aviate:finish": 1.0
+   },
+   "model": "create_aviate:block/aluminium/white/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 2.0
+   },
+   "model": "create_aviate:block/aluminium/orange/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 3.0
+   },
+   "model": "create_aviate:block/aluminium/magenta/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 4.0
+   },
+   "model": "create_aviate:block/aluminium/light_blue/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 5.0
+   },
+   "model": "create_aviate:block/aluminium/yellow/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 6.0
+   },
+   "model": "create_aviate:block/aluminium/lime/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 7.0
+   },
+   "model": "create_aviate:block/aluminium/pink/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 8.0
+   },
+   "model": "create_aviate:block/aluminium/gray/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 9.0
+   },
+   "model": "create_aviate:block/aluminium/light_gray/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 10.0
+   },
+   "model": "create_aviate:block/aluminium/cyan/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 11.0
+   },
+   "model": "create_aviate:block/aluminium/purple/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 12.0
+   },
+   "model": "create_aviate:block/aluminium/blue/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 13.0
+   },
+   "model": "create_aviate:block/aluminium/brown/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 14.0
+   },
+   "model": "create_aviate:block/aluminium/green/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 15.0
+   },
+   "model": "create_aviate:block/aluminium/red/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 16.0
+   },
+   "model": "create_aviate:block/aluminium/black/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 17.0
+   },
+   "model": "create_aviate:block/aluminium/maroon/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 18.0
+   },
+   "model": "create_aviate:block/aluminium/rose/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 19.0
+   },
+   "model": "create_aviate:block/aluminium/coral/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 20.0
+   },
+   "model": "create_aviate:block/aluminium/indigo/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 21.0
+   },
+   "model": "create_aviate:block/aluminium/navy/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 22.0
+   },
+   "model": "create_aviate:block/aluminium/slate/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 23.0
+   },
+   "model": "create_aviate:block/aluminium/olive/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 24.0
+   },
+   "model": "create_aviate:block/aluminium/amber/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 25.0
+   },
+   "model": "create_aviate:block/aluminium/beige/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 26.0
+   },
+   "model": "create_aviate:block/aluminium/teal/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 27.0
+   },
+   "model": "create_aviate:block/aluminium/mint/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 28.0
+   },
+   "model": "create_aviate:block/aluminium/aqua/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 29.0
+   },
+   "model": "create_aviate:block/aluminium/verdant/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 30.0
+   },
+   "model": "create_aviate:block/aluminium/forest/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 31.0
+   },
+   "model": "create_aviate:block/aluminium/ginger/catwalk"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 32.0
+   },
+   "model": "create_aviate:block/aluminium/tan/catwalk"
+  }
+ ]
+}

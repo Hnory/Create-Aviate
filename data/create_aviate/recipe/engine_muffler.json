@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SWS",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "item": "create:iron_sheet"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "result": {
+    "id": "create_aviate:engine_muffler",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "dashpanels:block/wall_control_panel/single"
+    }
+  }
+}

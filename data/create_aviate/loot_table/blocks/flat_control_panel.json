@@ -1,0 +1,117 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dashpanels"
+    }
+  ],
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "create_aviate:flat_control_panel",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "add": true,
+              "count": 1.0,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "create_aviate:flat_control_panel",
+                  "properties": {
+                    "down": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "add": true,
+              "count": 1.0,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "create_aviate:flat_control_panel",
+                  "properties": {
+                    "up": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "add": true,
+              "count": 1.0,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "create_aviate:flat_control_panel",
+                  "properties": {
+                    "north": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "add": true,
+              "count": 1.0,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "create_aviate:flat_control_panel",
+                  "properties": {
+                    "south": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "add": true,
+              "count": 1.0,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "create_aviate:flat_control_panel",
+                  "properties": {
+                    "west": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "add": true,
+              "count": 1.0,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "create_aviate:flat_control_panel",
+                  "properties": {
+                    "east": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "add": true,
+              "count": -1.0
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "create_aviate:blocks/flat_control_panel"
+}

@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "create_aviate:block/engines/radial_engine_particle" } }
+  ]
+}

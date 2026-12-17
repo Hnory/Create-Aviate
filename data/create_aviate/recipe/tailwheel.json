@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "create_aviate:shown",
+   "feature": "landing_gear"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "P",
+  "K"
+ ],
+ "key": {
+  "P": {
+   "tag": "c:plates/iron"
+  },
+  "K": {
+   "item": "minecraft:dried_kelp"
+  }
+ },
+ "result": {
+  "id": "create_aviate:tailwheel"
+ }
+}

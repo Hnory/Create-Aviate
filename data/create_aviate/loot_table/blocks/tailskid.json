@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "create_aviate:blocks/tailskid",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "create_aviate:tailskid"
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ]
+  }
+ ]
+}

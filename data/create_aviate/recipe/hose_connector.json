@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [" B ", "ACA", " B "],
+  "key": {
+    "A": { "item": "create:andesite_alloy" },
+    "B": { "item": "create:fluid_pipe" },
+    "C": { "item": "minecraft:copper_ingot" }
+  },
+  "result": { "id": "create_aviate:hose_connector", "count": 1 }
+}

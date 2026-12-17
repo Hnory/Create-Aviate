@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","pattern":[" R "," R ","SIS"],"key":{"R":{"item":"minecraft:lightning_rod"},"S":{"item":"create:iron_sheet"},"I":{"item":"minecraft:iron_ingot"}},"result":{"id":"create_aviate:wing_antenna","count":1}}

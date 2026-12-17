@@ -1,0 +1,20 @@
+newmtl reinforced_wing_texture
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/reinforced_wing
+
+newmtl reinforced_wing_modules
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/reinforced_wing_modules
+
+newmtl reinforced_wing_lens
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+neoforge_TintIndex 0
+map_Kd create_aviate:block/reinforced_wing_modules
+
+newmtl symmetric_wing_lines
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/symmetric_wing

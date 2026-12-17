@@ -1,0 +1,27 @@
+{
+  "type": "ritchiesfirearmengine:explosive",
+  "muzzle_velocity": 34,
+  "drag": 0.0025,
+  "quadratic_drag": true,
+  "gravity": 0.03,
+  "max_age": 60,
+  "arming_time": 4,
+  "knockback": 1.2,
+  "damage_model": [
+    {
+      "distance": 0,
+      "damage": 28
+    }
+  ],
+  "damage_type": "rfe_builtin:bullet",
+  "explosion_damage_type": "minecraft:explosion",
+  "hit_multiplier": "rfe_builtin:generic_headshot_strong",
+  "penetration": "rfe_builtin:default_ap",
+  "block_explosion_power": 1.2,
+  "entity_explosion_power": 3.5,
+  "entity_damage_scale": 1.4,
+  "entity_knockback_scale": 1.2,
+  "size": 0.25,
+  "detonation_threshold_damage": 1.0,
+  "pass_sound": "rfe_builtin:projectile.generic.whizz"
+}

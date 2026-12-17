@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:cable_bearing",
+  "properties": {
+    "sable:mass": 0.2
+  }
+}

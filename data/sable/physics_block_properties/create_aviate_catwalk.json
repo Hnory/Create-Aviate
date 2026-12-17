@@ -1,0 +1,6 @@
+{
+ "selector": "#create_aviate:catwalks",
+ "properties": {
+  "sable:mass": 0.15
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " P ",
+  "PHP",
+  " P "
+ ],
+ "key": {
+  "P": {
+   "tag": "c:plates/iron"
+  },
+  "H": {
+   "item": "create_aviate:propeller_mount"
+  }
+ },
+ "result": {
+  "id": "create_aviate:large_propeller_hub"
+ }
+}

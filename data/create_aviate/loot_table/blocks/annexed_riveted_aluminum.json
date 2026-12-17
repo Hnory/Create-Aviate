@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "create_aviate:annexed_riveted_aluminum",
+     "functions": [
+      {
+       "function": "minecraft:copy_state",
+       "block": "create_aviate:annexed_riveted_aluminum",
+       "properties": [
+        "finish"
+       ]
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ]
+  }
+ ]
+}

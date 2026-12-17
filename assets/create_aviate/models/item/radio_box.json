@@ -1,0 +1,11 @@
+{
+  "parent": "create_aviate:block/instruments/radio_box_complete",
+  "_comment": "The mesh is centred on the block centre by Import-PanelInstruments.ps1, so nothing here translates it. The scale is what Test-InventorySizes measured as filling a slot.",
+  "display": {
+    "gui": { "rotation": [30, 225, 0], "translation": [0, 0, 0], "scale": [1.6, 1.6, 1.6] },
+    "ground": { "rotation": [30, 225, 0], "translation": [0, 2, 0], "scale": [0.8, 0.8, 0.8] },
+    "fixed": { "rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [0.96, 0.96, 0.96] },
+    "firstperson_righthand": { "rotation": [60, -20, 0], "translation": [0, 3, 0], "scale": [0.96, 0.96, 0.96] },
+    "thirdperson_righthand": { "rotation": [60, -20, 0], "translation": [0, 3.5, 0], "scale": [0.96, 0.96, 0.96] }
+  }
+}

@@ -1,0 +1,31 @@
+{
+ "loader": "neoforge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "parent": "create_aviate:item/rangefinder_in_hand",
+  "textures": {
+   "0": "create_aviate:item/rangefinder/light_blue_model",
+   "particle": "create_aviate:item/rangefinder/light_blue_model"
+  }
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "create_aviate:item/rangefinder/light_blue"
+   }
+  },
+  "ground": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "create_aviate:item/rangefinder/light_blue"
+   }
+  },
+  "fixed": {
+   "parent": "minecraft:item/generated",
+   "textures": {
+    "layer0": "create_aviate:item/rangefinder/light_blue"
+   }
+  }
+ }
+}

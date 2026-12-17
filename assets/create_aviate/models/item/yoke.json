@@ -1,0 +1,11 @@
+{
+  "parent": "create_aviate:block/instruments/yoke_complete",
+  "_comment": "The block-centre box is already on 0.5. The gui translation is the vertex mass, which sits off that box. Putting the translation back to 0 recentres the empty space and leaves the yoke high in the slot.",
+  "display": {
+    "gui": { "rotation": [30, 225, 0], "translation": [-1.31, 1.04, -0.91], "scale": [0.8, 0.8, 0.8] },
+    "ground": { "rotation": [30, 225, 0], "translation": [0, 2, 0], "scale": [0.4, 0.4, 0.4] },
+    "fixed": { "rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [0.99, 0.99, 0.99] },
+    "firstperson_righthand": { "rotation": [60, -20, 0], "translation": [0, 3, 0], "scale": [0.99, 0.99, 0.99] },
+    "thirdperson_righthand": { "rotation": [60, -20, 0], "translation": [0, 3.5, 0], "scale": [0.99, 0.99, 0.99] }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:fuel_drum",
+  "properties": {
+    "sable:mass": 0.3
+  }
+}

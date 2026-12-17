@@ -1,0 +1,36 @@
+{
+  "textures": {
+    "particle": "create_aviate:block/copycat_wing_base",
+    "all": "create_aviate:block/copycat_wing_base",
+    "mark": "create_aviate:block/symmetric_wing"
+  },
+  "elements": [{
+    "from": [7, 0, 0],
+    "to": [9, 16, 16],
+    "faces": {
+      "up": {"texture": "#all"},
+      "down": {"texture": "#all"},
+      "east": {"texture": "#all"},
+      "west": {"texture": "#all"},
+      "north": {"texture": "#all"},
+      "south": {"texture": "#all"}
+    }
+  }, {
+    "from": [6.99, 0, 0],
+    "to": [6.99, 16, 16],
+    "faces": {
+      "east": {"uv": [0, 0, 4, 4], "texture": "#mark"},
+      "west": {"uv": [0, 0, 4, 4], "texture": "#mark"}
+    }
+  }, {
+    "from": [9.01, 0, 0],
+    "to": [9.01, 16, 16],
+    "faces": {
+      "east": {"uv": [0, 0, 4, 4], "texture": "#mark"},
+      "west": {"uv": [0, 0, 4, 4], "texture": "#mark"}
+    }
+  }],
+  "display": {"gui": {"rotation": [30, 315, 0], "scale": [0.625, 0.625, 0.625]}, "ground": {"scale": [0.5, 0.5, 0.5]},
+    "firstperson_righthand": {"rotation": [0, 45, 0], "scale": [0.65, 0.65, 0.65]},
+    "thirdperson_righthand": {"rotation": [0, 45, 0], "scale": [0.55, 0.55, 0.55]}}
+}

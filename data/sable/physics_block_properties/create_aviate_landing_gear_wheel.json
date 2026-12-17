@@ -1,0 +1,13 @@
+{
+  "selector": "create_aviate:landing_gear_wheel",
+  "properties": {
+    "sable:mass": 0.3,
+    "sable:friction": 0.04,
+    "sable:restitution": 0.1
+  },
+  "overrides": {
+    "braked=true": {
+      "sable:friction": 1.6
+    }
+  }
+}

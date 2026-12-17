@@ -1,0 +1,7 @@
+{
+  "parent": "create_aviate:item/pocket_panel_link",
+  "textures": {
+    "t0": "create_aviate:block/instruments/seat_typewriter_link",
+    "particle": "create_aviate:block/instruments/seat_typewriter_link"
+  }
+}

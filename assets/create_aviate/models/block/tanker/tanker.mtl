@@ -1,0 +1,7 @@
+newmtl face
+Kd 1 1 1
+map_Kd #face
+
+newmtl side
+Kd 1 1 1
+map_Kd #side

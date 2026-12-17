@@ -1,0 +1,206 @@
+{
+ "textures": {
+  "t2": "create_aviate:block/aluminium/green/large_propeller_hub",
+  "t1": "create_aviate:block/large_propeller_hub/steel",
+  "particle": "create_aviate:block/aluminium/green/large_propeller_hub"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    6,
+    13
+   ],
+   "to": [
+    10,
+    10,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      13.0,
+      4.25,
+      13.75,
+      5.25
+     ],
+     "texture": "#t1"
+    },
+    "south": {
+     "uv": [
+      12.25,
+      4.25,
+      13.25,
+      5.25
+     ],
+     "texture": "#t1"
+    },
+    "west": {
+     "uv": [
+      13.0,
+      4.25,
+      13.75,
+      5.25
+     ],
+     "texture": "#t1"
+    },
+    "up": {
+     "uv": [
+      13.75,
+      5.25,
+      13.0,
+      4.25
+     ],
+     "texture": "#t1",
+     "rotation": 90
+    },
+    "down": {
+     "uv": [
+      13.75,
+      4.25,
+      13.0,
+      5.25
+     ],
+     "texture": "#t1",
+     "rotation": 90
+    }
+   }
+  },
+  {
+   "from": [
+    1.5,
+    1.5,
+    8.975
+   ],
+   "to": [
+    14.5,
+    14.5,
+    15.975
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      6.5,
+      6.5
+     ],
+     "texture": "#t2"
+    },
+    "east": {
+     "uv": [
+      0.0,
+      6.0,
+      6.5,
+      9.5
+     ],
+     "texture": "#t2",
+     "rotation": 90
+    },
+    "south": {
+     "uv": [
+      8.0,
+      8.0,
+      14.5,
+      14.5
+     ],
+     "texture": "#t2"
+    },
+    "west": {
+     "uv": [
+      0.0,
+      9.5,
+      6.5,
+      6.0
+     ],
+     "texture": "#t2",
+     "rotation": 90
+    },
+    "up": {
+     "uv": [
+      6.5,
+      9.5,
+      0.0,
+      6.0
+     ],
+     "texture": "#t2",
+     "rotation": 180
+    },
+    "down": {
+     "uv": [
+      6.5,
+      6.0,
+      0.0,
+      9.5
+     ],
+     "texture": "#t2",
+     "rotation": 180
+    }
+   }
+  },
+  {
+   "from": [
+    13.5,
+    13.5,
+    15.975
+   ],
+   "to": [
+    2.5,
+    2.5,
+    13.975
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      0.5,
+      5.5,
+      5.0,
+      6.5
+     ],
+     "texture": "#t2",
+     "rotation": 90
+    },
+    "south": {
+     "uv": [
+      1.0,
+      1.0,
+      5.5,
+      5.5
+     ],
+     "texture": "#t2"
+    },
+    "west": {
+     "uv": [
+      0.5,
+      6.5,
+      5.0,
+      5.5
+     ],
+     "texture": "#t2",
+     "rotation": 90
+    },
+    "up": {
+     "uv": [
+      5.0,
+      6.5,
+      0.5,
+      5.5
+     ],
+     "texture": "#t2",
+     "rotation": 180
+    },
+    "down": {
+     "uv": [
+      5.0,
+      5.5,
+      0.5,
+      6.5
+     ],
+     "texture": "#t2",
+     "rotation": 180
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,8 @@
+{
+  "sound_event": "create_aviate:music_disc.lift",
+  "description": {
+    "translate": "jukebox_song.create_aviate.lift"
+  },
+  "length_in_seconds": 114.0,
+  "comparator_output": 12
+}

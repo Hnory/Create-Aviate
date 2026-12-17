@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    { "item": "create_aviate:airframe_cover" },
+    { "item": "copycats:copycat_block" }
+  ],
+  "result": { "id": "create_aviate:copycat_airframe_cover", "count": 1 }
+}

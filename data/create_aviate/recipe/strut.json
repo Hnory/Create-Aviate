@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  P",
+    " A ",
+    "P  "
+  ],
+  "key": {
+    "P": { "item": "create:iron_sheet" },
+    "A": { "item": "create:andesite_alloy" }
+  },
+  "result": {
+    "id": "create_aviate:strut",
+    "count": 4
+  }
+}

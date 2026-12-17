@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:boxer_engine",
+  "properties": {
+    "sable:mass": 2.0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:flat_control_panel",
+  "properties": {
+    "sable:mass": 0.3
+  }
+}

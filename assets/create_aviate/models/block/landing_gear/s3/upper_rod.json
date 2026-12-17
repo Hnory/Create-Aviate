@@ -1,0 +1,77 @@
+{
+ "textures": {
+  "t0": "create_aviate:block/landing_gear/gear",
+  "particle": "create_aviate:block/landing_gear/gear"
+ },
+ "elements": [
+  {
+   "from": [
+    8,
+    13.355,
+    9.79472
+   ],
+   "to": [
+    8,
+    14.355,
+    14.79472
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.625,
+      3.75,
+      0.625,
+      4.0
+     ],
+     "texture": "#t0"
+    },
+    "east": {
+     "uv": [
+      9.25,
+      2.25,
+      8.0,
+      2.5
+     ],
+     "texture": "#t0"
+    },
+    "south": {
+     "uv": [
+      0.375,
+      3.75,
+      0.375,
+      4.0
+     ],
+     "texture": "#t0"
+    },
+    "west": {
+     "uv": [
+      8.0,
+      2.25,
+      9.25,
+      2.5
+     ],
+     "texture": "#t0"
+    },
+    "up": {
+     "uv": [
+      0.375,
+      0.0,
+      0.375,
+      1.25
+     ],
+     "texture": "#t0"
+    },
+    "down": {
+     "uv": [
+      0.375,
+      0.25,
+      0.375,
+      1.5
+     ],
+     "texture": "#t0"
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

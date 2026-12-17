@@ -1,0 +1,216 @@
+{
+ "parent": "create_aviate:block/fuel_drum/natural",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -1.5,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "create_aviate:finish": 1.0
+   },
+   "model": "create_aviate:item/fuel_drum/white"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 2.0
+   },
+   "model": "create_aviate:item/fuel_drum/orange"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 3.0
+   },
+   "model": "create_aviate:item/fuel_drum/magenta"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 4.0
+   },
+   "model": "create_aviate:item/fuel_drum/light_blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 5.0
+   },
+   "model": "create_aviate:item/fuel_drum/yellow"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 6.0
+   },
+   "model": "create_aviate:item/fuel_drum/lime"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 7.0
+   },
+   "model": "create_aviate:item/fuel_drum/pink"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 8.0
+   },
+   "model": "create_aviate:item/fuel_drum/gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 9.0
+   },
+   "model": "create_aviate:item/fuel_drum/light_gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 10.0
+   },
+   "model": "create_aviate:item/fuel_drum/cyan"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 11.0
+   },
+   "model": "create_aviate:item/fuel_drum/purple"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 12.0
+   },
+   "model": "create_aviate:item/fuel_drum/blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 13.0
+   },
+   "model": "create_aviate:item/fuel_drum/brown"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 14.0
+   },
+   "model": "create_aviate:item/fuel_drum/green"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 15.0
+   },
+   "model": "create_aviate:item/fuel_drum/red"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 16.0
+   },
+   "model": "create_aviate:item/fuel_drum/black"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 17.0
+   },
+   "model": "create_aviate:item/fuel_drum/maroon"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 18.0
+   },
+   "model": "create_aviate:item/fuel_drum/rose"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 19.0
+   },
+   "model": "create_aviate:item/fuel_drum/coral"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 20.0
+   },
+   "model": "create_aviate:item/fuel_drum/indigo"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 21.0
+   },
+   "model": "create_aviate:item/fuel_drum/navy"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 22.0
+   },
+   "model": "create_aviate:item/fuel_drum/slate"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 23.0
+   },
+   "model": "create_aviate:item/fuel_drum/olive"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 24.0
+   },
+   "model": "create_aviate:item/fuel_drum/amber"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 25.0
+   },
+   "model": "create_aviate:item/fuel_drum/beige"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 26.0
+   },
+   "model": "create_aviate:item/fuel_drum/teal"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 27.0
+   },
+   "model": "create_aviate:item/fuel_drum/mint"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 28.0
+   },
+   "model": "create_aviate:item/fuel_drum/aqua"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 29.0
+   },
+   "model": "create_aviate:item/fuel_drum/verdant"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 30.0
+   },
+   "model": "create_aviate:item/fuel_drum/forest"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 31.0
+   },
+   "model": "create_aviate:item/fuel_drum/ginger"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 32.0
+   },
+   "model": "create_aviate:item/fuel_drum/tan"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "loader": "neoforge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "parent": "create_aviate:item/spray_can_held"
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "create_aviate:item/spray_can_flat"
+  },
+  "ground": {
+   "parent": "create_aviate:item/spray_can_flat"
+  },
+  "fixed": {
+   "parent": "create_aviate:item/spray_can_flat"
+  }
+ }
+}

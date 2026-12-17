@@ -1,0 +1,14 @@
+{
+ "loader": "neoforge:obj",
+ "model": "create_aviate:models/block/tanker/core_lh.obj",
+ "automatic_culling": false,
+ "shade_quads": true,
+ "flip_v": false,
+ "ambientocclusion": false,
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "face": "create_aviate:block/aluminium/teal/tanker_face",
+  "side": "create_aviate:block/aluminium/teal/tanker_side_single",
+  "particle": "create_aviate:block/aluminium/teal/tanker_side_single"
+ }
+}

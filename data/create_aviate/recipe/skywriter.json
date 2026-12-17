@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_aviate:shown",
+      "feature": "skywriter"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " N ",
+    "CTC",
+    " R "
+  ],
+  "key": {
+    "N": {
+      "item": "create:fluid_pipe"
+    },
+    "C": {
+      "tag": "c:plates/copper"
+    },
+    "T": {
+      "item": "create:fluid_tank"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "create_aviate:skywriter",
+    "count": 1
+  }
+}

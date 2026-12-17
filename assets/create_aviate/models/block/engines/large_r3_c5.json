@@ -1,0 +1,7 @@
+{
+    "loader":  "neoforge:obj",
+    "model":  "create_aviate:models/block/engines/large_r3_c5.obj",
+    "automatic_culling":  false,
+    "shade_quads":  true,
+    "flip_v":  false
+}

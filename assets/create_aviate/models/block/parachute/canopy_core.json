@@ -1,0 +1,13 @@
+{
+ "loader": "neoforge:obj",
+ "model": "create_aviate:models/block/parachute/canopy_art.obj",
+ "automatic_culling": false,
+ "shade_quads": true,
+ "flip_v": false,
+ "ambientocclusion": false,
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "cloth": "create_aviate:block/parachute/canopy_cloth",
+  "particle": "create_aviate:block/parachute_canopy"
+ }
+}

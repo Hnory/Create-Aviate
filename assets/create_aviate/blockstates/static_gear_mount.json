@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "create_aviate:block/static_gear_mount/particle" } }
+  ]
+}

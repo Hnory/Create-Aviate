@@ -1,0 +1,20 @@
+{
+  "selector": "create_aviate:tanker",
+  "properties": {
+    "sable:mass": 1.0
+  },
+  "overrides": {
+    "fill=1": {
+      "sable:mass": 8.0
+    },
+    "fill=2": {
+      "sable:mass": 15.0
+    },
+    "fill=3": {
+      "sable:mass": 22.0
+    },
+    "fill=4": {
+      "sable:mass": 30.0
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:steerable_tailwheel",
+  "properties": {
+    "sable:mass": 0.25
+  }
+}

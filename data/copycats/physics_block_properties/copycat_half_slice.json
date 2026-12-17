@@ -1,0 +1,7 @@
+{
+  "selector": "copycats:copycat_half_slice",
+  "properties": {
+    "sable:mass": 0.0625,
+    "sable:volume": 0.0625
+  }
+}

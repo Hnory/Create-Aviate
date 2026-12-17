@@ -1,0 +1,25 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 500,
+      "fluid": "minecraft:water"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:dyes/lime"
+    }
+  ],
+  "results": [
+    {
+      "amount": 500,
+      "id": "create_aviate:antifreeze"
+    }
+  ]
+}

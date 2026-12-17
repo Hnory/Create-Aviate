@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "equipment",
+    "pattern": [
+        "I",
+        "C",
+        "D"
+    ],
+    "key": {
+        "I": {
+            "item": "create:iron_sheet"
+        },
+        "C": {
+            "item": "create:cogwheel"
+        },
+        "D": {
+            "item": "minecraft:red_dye"
+        }
+    },
+    "result": {
+        "id": "create_aviate:ratchet_wrench",
+        "count": 1
+    }
+}

@@ -1,0 +1,20 @@
+{
+  "textures": {
+    "cable": "create_aviate:block/spools",
+    "particle": "create_aviate:block/spools"
+  },
+  "elements": [
+    {
+      "from": [7, 7, 0],
+      "to": [9, 9, 16],
+      "faces": {
+        "north": { "uv": [7, 7, 9, 9], "texture": "#cable" },
+        "east": { "uv": [0, 7, 16, 9], "texture": "#cable" },
+        "south": { "uv": [7, 7, 9, 9], "texture": "#cable" },
+        "west": { "uv": [0, 7, 16, 9], "texture": "#cable" },
+        "up": { "uv": [0, 7, 16, 9], "texture": "#cable" },
+        "down": { "uv": [0, 7, 16, 9], "texture": "#cable" }
+      }
+    }
+  ]
+}

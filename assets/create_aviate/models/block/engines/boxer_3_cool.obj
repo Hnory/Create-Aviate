@@ -1,0 +1,4 @@
+# Generated from banked\boxer6.bbmodel by tools/import_engines.py
+mtllib engines.mtl
+o boxer_3_cool
+usemtl boxer6

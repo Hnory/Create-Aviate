@@ -1,0 +1,164 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/octanated_lava_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/octanated_lava_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_3"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_4"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_5"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_6"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_7"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_8"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_9"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_10"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_11"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_12"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_13"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_14"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_15"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_16"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_17"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_18"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_19"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_20"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_21"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_22"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_23"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_24"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_25"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_26"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_27"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_28"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_29"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_30"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_31"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_32"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_33"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_34"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_aviate:fluid/castor_oil_still_35"
+    }
+  ]
+}

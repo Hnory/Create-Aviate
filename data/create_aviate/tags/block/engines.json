@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "create_aviate:inline_engine",
+    "create_aviate:a_bank_engine",
+    "create_aviate:v_bank_engine",
+    "create_aviate:boxer_engine",
+    "create_aviate:radial_engine",
+    "create_aviate:rotary_engine",
+    "create_aviate:turboprop_engine"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:parachute_canopy",
+  "properties": {
+    "sable:mass": 0.02
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "loader": "neoforge:obj",
+  "model": "create_aviate:models/block/airframe_structure/cover_10.obj",
+  "automatic_culling": false,
+  "shade_quads": true,
+  "render_type": "minecraft:translucent",
+  "flip_v": false
+}

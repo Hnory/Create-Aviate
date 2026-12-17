@@ -1,0 +1,4 @@
+newmtl static_gear_texture
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/static_gear_mount

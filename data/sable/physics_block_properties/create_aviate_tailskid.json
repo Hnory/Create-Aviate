@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:tailskid",
+  "properties": {
+    "sable:mass": 0.1
+  }
+}

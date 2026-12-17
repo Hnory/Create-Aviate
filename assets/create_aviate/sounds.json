@@ -1,0 +1,194 @@
+{
+  "redstone_motor_stream": { "sounds": [{ "name": "create_aviate:hatchesynth/silence", "stream": true, "attenuation_distance": 10 }] },
+  "engine_stream": { "sounds": [{ "name": "create_aviate:hatchesynth/silence", "stream": true, "attenuation_distance": 192 }] },
+  "gun_stream": { "subtitle": "create_aviate.subtitle.gunfire", "sounds": [{ "name": "create_aviate:hatchesynth/silence", "stream": true, "attenuation_distance": 192 }] },
+  "switch_on": { "subtitle": "create_aviate.subtitle.switch", "sounds": [ "create_aviate:hatchesynth/switch_on1", "create_aviate:hatchesynth/switch_on2", "create_aviate:hatchesynth/switch_on3" ] },
+  "switch_off": { "subtitle": "create_aviate.subtitle.switch", "sounds": [ "create_aviate:hatchesynth/switch_off1", "create_aviate:hatchesynth/switch_off2", "create_aviate:hatchesynth/switch_off3" ] },
+  "parking_brake_set": { "subtitle": "create_aviate.subtitle.parking_brake", "sounds": [
+    "create_aviate:hatchesynth/parking_brake_set1",
+    "create_aviate:hatchesynth/parking_brake_set2",
+    "create_aviate:hatchesynth/parking_brake_set3" ] },
+  "parking_brake_release": { "subtitle": "create_aviate.subtitle.parking_brake", "sounds": [
+    "create_aviate:hatchesynth/parking_brake_release1",
+    "create_aviate:hatchesynth/parking_brake_release2",
+    "create_aviate:hatchesynth/parking_brake_release3" ] },
+  "io360_startup": {
+    "subtitle": "subtitles.create_aviate.io360_startup",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/enginelycomingo360_starting",
+        "stream": false
+      }
+    ]
+  },
+  "io360_crank_intro": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_crankingintro", "stream": false }] },
+  "io360_crank_loop": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_crankingloop", "stream": false }] },
+  "io360_crank_outro": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_crankingoutro", "stream": false }] },
+  "io360_stopping": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_stopping", "stream": true }] },
+  "io360_running": {
+    "subtitle": "subtitles.create_aviate.io360_running",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/enginelycomingo360_running_2000",
+        "stream": true
+      }
+    ]
+  },
+  "io360_running_800": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_running_800", "stream": true }] },
+  "io360_running_1600": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_running_1600", "stream": true }] },
+  "io360_running_2500": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_running_2500", "stream": true }] },
+  "radial7_10_startup": {
+    "subtitle": "subtitles.create_aviate.radial7_10_startup",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/enginebristolmercury_starting",
+        "stream": false
+      }
+    ]
+  },
+  "radial7_10_running": {
+    "subtitle": "subtitles.create_aviate.radial7_10_running",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/enginebristolmercury_running_2300rpm",
+        "stream": true
+      }
+    ]
+  },
+  "radial7_10_running_800": { "sounds": [{ "name": "snassets_engines:engines/enginebristolmercury_running_800rpm", "stream": true }] },
+  "radial7_10_running_1300": { "sounds": [{ "name": "snassets_engines:engines/enginebristolmercury_running_1300rpm", "stream": true }] },
+  "radial7_10_running_1800": { "sounds": [{ "name": "snassets_engines:engines/enginebristolmercury_running_1800rpm", "stream": true }] },
+  "radial7_10_stopping": { "sounds": [{ "name": "snassets_engines:engines/enginebristolmercury_stopping", "stream": true }] },
+  "inline4_crank_intro": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_crankintro", "stream": false }] },
+  "inline4_cranking": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_cranking", "stream": false }] },
+  "inline4_starting": {
+    "subtitle": "subtitles.create_aviate.inline4_starting",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/engine_230c_starting1",
+        "stream": false
+      }
+    ]
+  },
+  "inline4_running": {
+    "subtitle": "subtitles.create_aviate.inline4_running",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/engine_230c_8",
+        "stream": true
+      }
+    ]
+  },
+  "inline4_running_low": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_3", "stream": true }] },
+  "inline4_running_mid": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_6", "stream": true }] },
+  "inline4_running_high": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_7", "stream": true }] },
+  "inline4_stopping": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_stopping", "stream": true }] },
+  "diesel6_cranking": { "sounds": [{ "name": "snassets_engines:engines/ikarus/cjz932_cranking", "stream": false }] },
+  "diesel6_running": {
+    "subtitle": "subtitles.create_aviate.diesel6_running",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/ikarus/cjz932_high",
+        "stream": true
+      }
+    ]
+  },
+  "diesel6_running_idle": { "sounds": [{ "name": "snassets_engines:engines/ikarus/cjz932_idle", "stream": true }] },
+  "diesel6_running_low": { "sounds": [{ "name": "snassets_engines:engines/ikarus/cjz932_idlehigh", "stream": true }] },
+  "diesel6_running_mid": { "sounds": [{ "name": "snassets_engines:engines/ikarus/cjz932_dieselsound", "stream": true }] },
+  "diesel6_stopping": { "sounds": [{ "name": "snassets_engines:engines/ikarus/cjz932_stopping", "stream": true }] },
+  "v8_crank_intro": { "sounds": [{ "name": "snassets_engines:engines/highwayman/enginehighwayman_crankintro", "stream": false }] },
+  "v8_cranking": { "sounds": [{ "name": "snassets_engines:engines/highwayman/enginehighwayman_cranking", "stream": false }] },
+  "v8_starting": {
+    "subtitle": "subtitles.create_aviate.v8_starting",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/highwayman/enginehighwayman_starting",
+        "stream": false
+      }
+    ]
+  },
+  "v8_running": {
+    "subtitle": "subtitles.create_aviate.v8_running",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/highwayman/enginehighwayman_highrev",
+        "stream": true
+      }
+    ]
+  },
+  "v8_running_idle": { "sounds": [{ "name": "snassets_engines:engines/highwayman/enginehighwayman_idle", "stream": true }] },
+  "v8_running_low": { "sounds": [{ "name": "snassets_engines:engines/highwayman/enginehighwayman_idlehigh", "stream": true }] },
+  "v8_running_mid": { "sounds": [{ "name": "snassets_engines:engines/highwayman/enginehighwayman_midrev", "stream": true }] },
+  "turboprop_startup": {
+    "subtitle": "subtitles.create_aviate.turboprop_startup",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/engineallison250_crankingintro",
+        "stream": false
+      }
+    ]
+  },
+  "turboprop_magneto_start": { "sounds": [{ "name": "snassets_engines:engines/engineallison250_magnetohum_start", "stream": false }] },
+  "turboprop_running": {
+    "subtitle": "subtitles.create_aviate.turboprop_running",
+    "sounds": [
+      {
+        "name": "snassets_engines:engines/engineallison250_running",
+        "stream": true
+      }
+    ]
+  },
+  "turboprop_turbine": { "sounds": [{ "name": "snassets_engines:engines/engineallison250_running_turbine", "stream": true }] },
+  "turboprop_ignition": { "sounds": [{ "name": "snassets_engines:engines/engineallison250_cranking_grunt", "stream": false }] },
+  "turboprop_stopping": { "sounds": [{ "name": "snassets_engines:engines/engineallison250_magnetohum_stop", "stream": true }] },
+  "flame_popping": {
+    "subtitle": "subtitles.create_aviate.flame_popping",
+    "sounds": [
+      {
+        "name": "create_aviate:flame_popping",
+        "stream": true
+      }
+    ]
+  },
+  "cable_ratchet": {
+    "subtitle": "subtitles.create_aviate.cable_ratchet",
+    "sounds": [{ "name": "create_aviate:cable_ratchet", "stream": false }]
+  },
+  "modular_propeller_small": {
+    "sounds": [
+      {
+        "name": "create_aviate:propeller_running",
+        "stream": true
+      }
+    ]
+  },
+  "modular_propeller_large": {
+    "sounds": [
+      {
+        "name": "create_aviate:propeller_running",
+        "stream": true
+      }
+    ]
+  },
+  "io360_running_800_inside": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_running_800_inside", "stream": false }] },
+  "io360_running_1600_inside": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_running_1600_inside", "stream": false }] },
+  "io360_running_inside": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_running_2000_inside", "stream": false }] },
+  "io360_running_2500_inside": { "sounds": [{ "name": "snassets_engines:engines/enginelycomingo360_running_2500_inside", "stream": false }] },
+  "radial7_10_running_800_inside": { "sounds": [{ "name": "snassets_engines:engines/enginebristolmercury_running_800rpm_inside", "stream": false }] },
+  "radial7_10_running_1300_inside": { "sounds": [{ "name": "snassets_engines:engines/enginebristolmercury_running_1300rpm_inside", "stream": false }] },
+  "radial7_10_running_1800_inside": { "sounds": [{ "name": "snassets_engines:engines/enginebristolmercury_running_1800rpm_inside", "stream": false }] },
+  "radial7_10_running_inside": { "sounds": [{ "name": "snassets_engines:engines/enginebristolmercury_running_2300rpm_inside", "stream": false }] },
+  "inline4_running_low_inside": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_3_inside", "stream": false }] },
+  "inline4_running_mid_inside": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_6_inside", "stream": false }] },
+  "inline4_running_high_inside": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_7_inside", "stream": false }] },
+  "inline4_running_inside": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_8_inside", "stream": false }] },
+  "inline4_cranking_inside": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_cranking_inside", "stream": false }] },
+  "inline4_crank_intro_inside": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_crankintro_inside", "stream": false }] },
+  "inline4_starting_inside": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_starting_inside1", "stream": true }] },
+  "inline4_stopping_inside": { "sounds": [{ "name": "snassets_engines:engines/engine_230c_stopping_inside0", "stream": true }] },
+  "v8_running_idle_inside": { "sounds": [{ "name": "snassets_engines:engines/highwayman/enginehighwayman_idle_inside", "stream": false }] },
+  "v8_starting_inside": { "sounds": [{ "name": "snassets_engines:engines/highwayman/enginehighwayman_starting_inside", "stream": true }] },
+  "music_disc.takeoff": { "sounds": [{ "name": "create_aviate:music/takeoff", "stream": true }] },
+  "music_disc.lift": { "sounds": [{ "name": "create_aviate:music/lift", "stream": true }] }
+}

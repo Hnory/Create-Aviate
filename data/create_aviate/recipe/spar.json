@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_aviate:strut"
+    }
+  ],
+  "result": {
+    "id": "create_aviate:spar",
+    "count": 2
+  }
+}

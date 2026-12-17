@@ -1,0 +1,135 @@
+{
+ "textures": {
+  "t2": "create_aviate:block/instruments/control_column",
+  "particle": "create_aviate:block/instruments/control_column"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    1,
+    4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      4.0,
+      6.0,
+      0.0,
+      7.0
+     ],
+     "texture": "#t2"
+    },
+    "east": {
+     "uv": [
+      0.0,
+      6.0,
+      4.0,
+      7.0
+     ],
+     "texture": "#t2"
+    },
+    "south": {
+     "uv": [
+      4.0,
+      6.0,
+      0.0,
+      7.0
+     ],
+     "texture": "#t2"
+    },
+    "west": {
+     "uv": [
+      0.0,
+      6.0,
+      4.0,
+      7.0
+     ],
+     "texture": "#t2"
+    },
+    "up": {
+     "uv": [
+      0.0,
+      6.0,
+      4.0,
+      10.0
+     ],
+     "texture": "#t2"
+    },
+    "down": {
+     "uv": [
+      0.0,
+      6.0,
+      4.0,
+      10.0
+     ],
+     "texture": "#t2"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0.5,
+    1
+   ],
+   "to": [
+    3,
+    1.5,
+    3
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.0,
+      8.0,
+      3.0,
+      9.0
+     ],
+     "texture": "#t2"
+    },
+    "east": {
+     "uv": [
+      3.0,
+      8.0,
+      1.0,
+      9.0
+     ],
+     "texture": "#t2"
+    },
+    "south": {
+     "uv": [
+      3.0,
+      7.0,
+      1.0,
+      8.0
+     ],
+     "texture": "#t2"
+    },
+    "west": {
+     "uv": [
+      1.0,
+      7.0,
+      3.0,
+      8.0
+     ],
+     "texture": "#t2"
+    },
+    "up": {
+     "uv": [
+      1.0,
+      7.0,
+      3.0,
+      9.0
+     ],
+     "texture": "#t2"
+    }
+   }
+  }
+ ]
+}

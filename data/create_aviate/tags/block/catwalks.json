@@ -1,0 +1,86 @@
+{
+ "replace": false,
+ "values": [
+  "create_aviate:catwalk",
+  "create_aviate:white_catwalk",
+  "create_aviate:orange_catwalk",
+  "create_aviate:magenta_catwalk",
+  "create_aviate:light_blue_catwalk",
+  "create_aviate:yellow_catwalk",
+  "create_aviate:lime_catwalk",
+  "create_aviate:pink_catwalk",
+  "create_aviate:gray_catwalk",
+  "create_aviate:light_gray_catwalk",
+  "create_aviate:cyan_catwalk",
+  "create_aviate:purple_catwalk",
+  "create_aviate:blue_catwalk",
+  "create_aviate:brown_catwalk",
+  "create_aviate:green_catwalk",
+  "create_aviate:red_catwalk",
+  "create_aviate:black_catwalk",
+  {
+   "id": "create_aviate:maroon_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:rose_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:coral_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:indigo_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:navy_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:slate_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:olive_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:amber_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:beige_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:teal_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:mint_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:aqua_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:verdant_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:forest_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:ginger_catwalk",
+   "required": false
+  },
+  {
+   "id": "create_aviate:tan_catwalk",
+   "required": false
+  }
+ ]
+}

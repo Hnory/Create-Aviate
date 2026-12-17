@@ -1,0 +1,79 @@
+{
+ "_comment": "placeholder gauge body, the face is drawn to the scales in CockpitGauges.java",
+ "textures": {
+  "face": "create_aviate:block/instruments/gauges/warning_panel",
+  "bezel": "create_aviate:block/instruments/gauges/bezel",
+  "particle": "create_aviate:block/instruments/gauges/bezel"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    6,
+    2.0,
+    4
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#face",
+     "rotation": 180
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#bezel"
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#bezel"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#bezel"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#bezel"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#bezel"
+    }
+   }
+  }
+ ]
+}

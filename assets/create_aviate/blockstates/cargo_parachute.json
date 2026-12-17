@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "create_aviate:block/cargo_parachute"
+    },
+    "open=true": {
+      "model": "create_aviate:block/cargo_parachute_open"
+    }
+  }
+}

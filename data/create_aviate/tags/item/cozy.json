@@ -1,0 +1,13 @@
+{
+  "values": [
+    {
+      "id": "aeronautics:aviators_goggles",
+      "required": false
+    },
+    "create_aviate:aviator_jacket",
+    "create_aviate:long_fall_boots",
+    "create_aviate:leather_earmuffs",
+    "create_aviate:aviator_cap",
+    "create_aviate:ballooneers_hat"
+  ]
+}

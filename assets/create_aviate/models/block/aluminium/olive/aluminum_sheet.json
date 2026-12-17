@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "create_aviate:block/aluminium/olive/aluminum_sheet_top",
+  "side": "create_aviate:block/aluminium/olive/aluminum_sheet_side"
+ }
+}

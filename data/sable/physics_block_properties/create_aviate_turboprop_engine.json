@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:turboprop_engine",
+  "properties": {
+    "sable:mass": 2.5
+  }
+}

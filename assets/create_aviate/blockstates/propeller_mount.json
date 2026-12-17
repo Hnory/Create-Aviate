@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "create_aviate:block/propeller_mount" },
+    "facing=south": { "model": "create_aviate:block/propeller_mount", "y": 180 },
+    "facing=east":  { "model": "create_aviate:block/propeller_mount", "y": 90 },
+    "facing=west":  { "model": "create_aviate:block/propeller_mount", "y": 270 },
+    "facing=up":    { "model": "create_aviate:block/propeller_mount", "x": 270 },
+    "facing=down":  { "model": "create_aviate:block/propeller_mount", "x": 90 }
+  }
+}

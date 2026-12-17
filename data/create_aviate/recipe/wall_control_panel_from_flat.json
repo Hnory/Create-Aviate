@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dashpanels"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "create_aviate:flat_control_panel"
+    }
+  ],
+  "result": {
+    "id": "dashpanels:wall_control_panel",
+    "count": 1
+  }
+}

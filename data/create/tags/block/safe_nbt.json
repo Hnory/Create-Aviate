@@ -1,0 +1,9 @@
+{
+  "values": [
+    "create_aviate:flat_control_panel",
+    {
+      "id": "#dashpanels:panels",
+      "required": false
+    }
+  ]
+}

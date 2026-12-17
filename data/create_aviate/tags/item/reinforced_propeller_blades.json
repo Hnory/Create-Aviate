@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "create_aviate:reinforced_propeller_blade",
+    "create_aviate:white_reinforced_propeller_blade",
+    "create_aviate:orange_reinforced_propeller_blade",
+    "create_aviate:magenta_reinforced_propeller_blade",
+    "create_aviate:light_blue_reinforced_propeller_blade",
+    "create_aviate:yellow_reinforced_propeller_blade",
+    "create_aviate:lime_reinforced_propeller_blade",
+    "create_aviate:pink_reinforced_propeller_blade",
+    "create_aviate:gray_reinforced_propeller_blade",
+    "create_aviate:light_gray_reinforced_propeller_blade",
+    "create_aviate:cyan_reinforced_propeller_blade",
+    "create_aviate:purple_reinforced_propeller_blade",
+    "create_aviate:blue_reinforced_propeller_blade",
+    "create_aviate:brown_reinforced_propeller_blade",
+    "create_aviate:green_reinforced_propeller_blade",
+    "create_aviate:red_reinforced_propeller_blade"
+  ]
+}

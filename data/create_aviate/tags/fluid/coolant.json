@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:water",
+    "minecraft:flowing_water",
+    "create_aviate:antifreeze",
+    "create_aviate:flowing_antifreeze",
+    "create_aviate:profreeze",
+    "create_aviate:flowing_profreeze"
+  ]
+}

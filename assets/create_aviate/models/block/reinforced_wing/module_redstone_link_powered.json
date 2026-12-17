@@ -1,0 +1,9 @@
+{
+  "credit": "Create receiver geometry, embedded at y=3 into the wing skin",
+  "parent": "create_aviate:block/reinforced_wing/module_redstone_link",
+  "textures": {
+    "particle": "create:block/redstone_bridge_powered",
+    "bridge": "create:block/redstone_bridge_powered",
+    "antenna": "create:block/redstone_antenna_powered"
+  }
+}

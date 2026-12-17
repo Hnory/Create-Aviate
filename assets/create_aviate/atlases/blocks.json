@@ -1,0 +1,95 @@
+{
+  "_comment": [
+    "The painted sheets. Nothing in a model names them: a painted mesh is the plain one with its",
+    "coordinates carried onto the other sheet. Without a source here they are never stitched, and",
+    "every painted thing reads as missing texture.",
+    "One folder per dye beside the plain sheet, which is where LoadedModel goes looking."
+  ],
+  "sources": [
+    {
+      "type": "minecraft:directory",
+      "source": "block/engines",
+      "prefix": "block/engines/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/white",
+      "prefix": "block/white/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/orange",
+      "prefix": "block/orange/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/magenta",
+      "prefix": "block/magenta/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/light_blue",
+      "prefix": "block/light_blue/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/yellow",
+      "prefix": "block/yellow/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/lime",
+      "prefix": "block/lime/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/pink",
+      "prefix": "block/pink/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/gray",
+      "prefix": "block/gray/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/light_gray",
+      "prefix": "block/light_gray/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/cyan",
+      "prefix": "block/cyan/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/purple",
+      "prefix": "block/purple/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/blue",
+      "prefix": "block/blue/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/brown",
+      "prefix": "block/brown/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/green",
+      "prefix": "block/green/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/red",
+      "prefix": "block/red/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "block/black",
+      "prefix": "block/black/"
+    }
+  ]
+}

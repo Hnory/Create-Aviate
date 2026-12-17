@@ -1,0 +1,103 @@
+{
+ "variants": {
+  "finish=natural": {
+   "model": "create_aviate:block/aluminium/natural/annexed_riveted_aluminum"
+  },
+  "finish=white": {
+   "model": "create_aviate:block/aluminium/white/annexed_riveted_aluminum"
+  },
+  "finish=orange": {
+   "model": "create_aviate:block/aluminium/orange/annexed_riveted_aluminum"
+  },
+  "finish=magenta": {
+   "model": "create_aviate:block/aluminium/magenta/annexed_riveted_aluminum"
+  },
+  "finish=light_blue": {
+   "model": "create_aviate:block/aluminium/light_blue/annexed_riveted_aluminum"
+  },
+  "finish=yellow": {
+   "model": "create_aviate:block/aluminium/yellow/annexed_riveted_aluminum"
+  },
+  "finish=lime": {
+   "model": "create_aviate:block/aluminium/lime/annexed_riveted_aluminum"
+  },
+  "finish=pink": {
+   "model": "create_aviate:block/aluminium/pink/annexed_riveted_aluminum"
+  },
+  "finish=gray": {
+   "model": "create_aviate:block/aluminium/gray/annexed_riveted_aluminum"
+  },
+  "finish=light_gray": {
+   "model": "create_aviate:block/aluminium/light_gray/annexed_riveted_aluminum"
+  },
+  "finish=cyan": {
+   "model": "create_aviate:block/aluminium/cyan/annexed_riveted_aluminum"
+  },
+  "finish=purple": {
+   "model": "create_aviate:block/aluminium/purple/annexed_riveted_aluminum"
+  },
+  "finish=blue": {
+   "model": "create_aviate:block/aluminium/blue/annexed_riveted_aluminum"
+  },
+  "finish=brown": {
+   "model": "create_aviate:block/aluminium/brown/annexed_riveted_aluminum"
+  },
+  "finish=green": {
+   "model": "create_aviate:block/aluminium/green/annexed_riveted_aluminum"
+  },
+  "finish=red": {
+   "model": "create_aviate:block/aluminium/red/annexed_riveted_aluminum"
+  },
+  "finish=black": {
+   "model": "create_aviate:block/aluminium/black/annexed_riveted_aluminum"
+  },
+  "finish=maroon": {
+   "model": "create_aviate:block/aluminium/maroon/annexed_riveted_aluminum"
+  },
+  "finish=rose": {
+   "model": "create_aviate:block/aluminium/rose/annexed_riveted_aluminum"
+  },
+  "finish=coral": {
+   "model": "create_aviate:block/aluminium/coral/annexed_riveted_aluminum"
+  },
+  "finish=indigo": {
+   "model": "create_aviate:block/aluminium/indigo/annexed_riveted_aluminum"
+  },
+  "finish=navy": {
+   "model": "create_aviate:block/aluminium/navy/annexed_riveted_aluminum"
+  },
+  "finish=slate": {
+   "model": "create_aviate:block/aluminium/slate/annexed_riveted_aluminum"
+  },
+  "finish=olive": {
+   "model": "create_aviate:block/aluminium/olive/annexed_riveted_aluminum"
+  },
+  "finish=amber": {
+   "model": "create_aviate:block/aluminium/amber/annexed_riveted_aluminum"
+  },
+  "finish=beige": {
+   "model": "create_aviate:block/aluminium/beige/annexed_riveted_aluminum"
+  },
+  "finish=teal": {
+   "model": "create_aviate:block/aluminium/teal/annexed_riveted_aluminum"
+  },
+  "finish=mint": {
+   "model": "create_aviate:block/aluminium/mint/annexed_riveted_aluminum"
+  },
+  "finish=aqua": {
+   "model": "create_aviate:block/aluminium/aqua/annexed_riveted_aluminum"
+  },
+  "finish=verdant": {
+   "model": "create_aviate:block/aluminium/verdant/annexed_riveted_aluminum"
+  },
+  "finish=forest": {
+   "model": "create_aviate:block/aluminium/forest/annexed_riveted_aluminum"
+  },
+  "finish=ginger": {
+   "model": "create_aviate:block/aluminium/ginger/annexed_riveted_aluminum"
+  },
+  "finish=tan": {
+   "model": "create_aviate:block/aluminium/tan/annexed_riveted_aluminum"
+  }
+ }
+}

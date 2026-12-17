@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_aviate:block/wing_radiator"
+    },
+    "facing=east": {
+      "model": "create_aviate:block/wing_radiator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_aviate:block/wing_radiator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_aviate:block/wing_radiator",
+      "y": 270
+    }
+  }
+}

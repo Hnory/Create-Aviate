@@ -1,0 +1,77 @@
+{
+ "textures": {
+  "t0": "create_aviate:block/tail_gear/tailwheel",
+  "particle": "create_aviate:block/tail_gear/tailwheel"
+ },
+ "elements": [
+  {
+   "from": [
+    7.5,
+    13.95937,
+    5.39675
+   ],
+   "to": [
+    8.5,
+    15.95937,
+    6.39675
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.0,
+      5.0,
+      14.0,
+      7.0
+     ],
+     "texture": "#t0"
+    },
+    "east": {
+     "uv": [
+      13.0,
+      5.0,
+      14.0,
+      7.0
+     ],
+     "texture": "#t0"
+    },
+    "south": {
+     "uv": [
+      13.0,
+      5.0,
+      14.0,
+      7.0
+     ],
+     "texture": "#t0"
+    },
+    "west": {
+     "uv": [
+      13.0,
+      5.0,
+      14.0,
+      7.0
+     ],
+     "texture": "#t0"
+    },
+    "up": {
+     "uv": [
+      11.0,
+      6.0,
+      12.0,
+      7.0
+     ],
+     "texture": "#t0"
+    },
+    "down": {
+     "uv": [
+      11.0,
+      6.0,
+      12.0,
+      7.0
+     ],
+     "texture": "#t0"
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

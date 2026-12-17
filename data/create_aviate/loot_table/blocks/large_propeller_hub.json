@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "create_aviate:blocks/large_propeller_hub",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "create_aviate:large_propeller_hub",
+     "functions": [
+      {
+       "function": "minecraft:copy_state",
+       "block": "create_aviate:large_propeller_hub",
+       "properties": [
+        "finish"
+       ]
+      }
+     ]
+    }
+   ],
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ]
+  }
+ ]
+}

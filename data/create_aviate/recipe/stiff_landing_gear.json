@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "create_aviate:shown",
+   "feature": "landing_gear"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "S",
+  "W"
+ ],
+ "key": {
+  "S": {
+   "item": "create:shaft"
+  },
+  "W": {
+   "item": "create_aviate:biplane_wheel"
+  }
+ },
+ "result": {
+  "id": "create_aviate:stiff_landing_gear"
+ }
+}

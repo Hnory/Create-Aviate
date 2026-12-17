@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=down": { "model": "create_aviate:block/hose_connector/particle" },
+    "facing=up": { "model": "create_aviate:block/hose_connector/particle" },
+    "facing=north": { "model": "create_aviate:block/hose_connector/particle" },
+    "facing=south": { "model": "create_aviate:block/hose_connector/particle" },
+    "facing=east": { "model": "create_aviate:block/hose_connector/particle" },
+    "facing=west": { "model": "create_aviate:block/hose_connector/particle" }
+  }
+}

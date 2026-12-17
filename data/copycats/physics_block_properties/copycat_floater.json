@@ -1,0 +1,7 @@
+{
+  "selector": "copycats:copycat_floater",
+  "properties": {
+    "sable:mass": 0.01,
+    "sable:volume": 1.0
+  }
+}

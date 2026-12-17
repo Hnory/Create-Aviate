@@ -1,0 +1,124 @@
+{
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        -0.5,
+        0,
+        0.25
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        -0.5,
+        0,
+        0.25
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -16.13,
+        14.29,
+        -28.55
+      ],
+      "translation": [
+        0,
+        -0.75,
+        0
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -16.13,
+        14.29,
+        -28.55
+      ],
+      "translation": [
+        0,
+        -0.75,
+        0
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    "ground": {
+      "rotation": [
+        82.44,
+        23.22,
+        18.3
+      ],
+      "scale": [
+        0.47,
+        0.47,
+        0.47
+      ]
+    },
+    "gui": {
+      "rotation": [
+        19,
+        28,
+        -50
+      ],
+      "translation": [
+        -1.25,
+        -1.75,
+        0
+      ],
+      "scale": [
+        0.72,
+        0.72,
+        0.72
+      ]
+    },
+    "head": {
+      "rotation": [
+        -58.75,
+        80.25,
+        0
+      ],
+      "translation": [
+        -7.25,
+        -0.5,
+        1.75
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -2.31,
+        23.22,
+        18.3
+      ],
+      "translation": [
+        0,
+        -1.5,
+        0
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    }
+  },
+  "textures": {
+    "0": "create_aviate:item/ratchet_wrench",
+    "particle": "create_aviate:item/ratchet_wrench"
+  }
+}

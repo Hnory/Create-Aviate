@@ -1,0 +1,14 @@
+newmtl antenna
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/antenna
+
+newmtl pitot_tube
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/pitot_tube
+
+newmtl fuel_port
+Ka 0 0 0
+Kd 1.0 1.0 1.0
+map_Kd create_aviate:block/fuel_port

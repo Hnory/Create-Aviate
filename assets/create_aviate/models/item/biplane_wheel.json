@@ -1,0 +1,241 @@
+{
+ "parent": "create_aviate:item/biplane_wheel/s1",
+ "overrides": [
+  {
+   "predicate": {
+    "create_aviate:style": 1.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/natural"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 1.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/white"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 2.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/orange"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 3.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/magenta"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 4.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/light_blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 5.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/yellow"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 6.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/lime"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 7.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/pink"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 8.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 9.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/light_gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 10.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/cyan"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 11.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/purple"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 12.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 13.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/brown"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 14.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/green"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 15.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/red"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 16.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/black"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 17.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/maroon"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 18.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/rose"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 19.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/coral"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 20.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/indigo"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 21.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/navy"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 22.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/slate"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 23.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/olive"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 24.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/amber"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 25.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/beige"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 26.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/teal"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 27.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/mint"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 28.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/aqua"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 29.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/verdant"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 30.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/forest"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 31.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/ginger"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 1.0,
+    "create_aviate:finish": 32.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s2/tan"
+  },
+  {
+   "predicate": {
+    "create_aviate:style": 2.0
+   },
+   "model": "create_aviate:item/biplane_wheel/s3"
+  }
+ ]
+}

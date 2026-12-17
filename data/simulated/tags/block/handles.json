@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "create_aviate:fuel_can",
+    "create_aviate:oil_can"
+  ]
+}

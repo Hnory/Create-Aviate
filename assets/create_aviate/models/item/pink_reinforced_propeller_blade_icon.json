@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "create_aviate:item/pink_reinforced_propeller_blade"
+  }
+}

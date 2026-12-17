@@ -1,0 +1,197 @@
+{
+ "parent": "create_aviate:block/aluminium/natural/polished_aluminum",
+ "overrides": [
+  {
+   "predicate": {
+    "create_aviate:finish": 1.0
+   },
+   "model": "create_aviate:block/aluminium/white/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 2.0
+   },
+   "model": "create_aviate:block/aluminium/orange/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 3.0
+   },
+   "model": "create_aviate:block/aluminium/magenta/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 4.0
+   },
+   "model": "create_aviate:block/aluminium/light_blue/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 5.0
+   },
+   "model": "create_aviate:block/aluminium/yellow/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 6.0
+   },
+   "model": "create_aviate:block/aluminium/lime/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 7.0
+   },
+   "model": "create_aviate:block/aluminium/pink/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 8.0
+   },
+   "model": "create_aviate:block/aluminium/gray/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 9.0
+   },
+   "model": "create_aviate:block/aluminium/light_gray/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 10.0
+   },
+   "model": "create_aviate:block/aluminium/cyan/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 11.0
+   },
+   "model": "create_aviate:block/aluminium/purple/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 12.0
+   },
+   "model": "create_aviate:block/aluminium/blue/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 13.0
+   },
+   "model": "create_aviate:block/aluminium/brown/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 14.0
+   },
+   "model": "create_aviate:block/aluminium/green/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 15.0
+   },
+   "model": "create_aviate:block/aluminium/red/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 16.0
+   },
+   "model": "create_aviate:block/aluminium/black/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 17.0
+   },
+   "model": "create_aviate:block/aluminium/maroon/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 18.0
+   },
+   "model": "create_aviate:block/aluminium/rose/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 19.0
+   },
+   "model": "create_aviate:block/aluminium/coral/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 20.0
+   },
+   "model": "create_aviate:block/aluminium/indigo/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 21.0
+   },
+   "model": "create_aviate:block/aluminium/navy/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 22.0
+   },
+   "model": "create_aviate:block/aluminium/slate/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 23.0
+   },
+   "model": "create_aviate:block/aluminium/olive/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 24.0
+   },
+   "model": "create_aviate:block/aluminium/amber/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 25.0
+   },
+   "model": "create_aviate:block/aluminium/beige/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 26.0
+   },
+   "model": "create_aviate:block/aluminium/teal/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 27.0
+   },
+   "model": "create_aviate:block/aluminium/mint/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 28.0
+   },
+   "model": "create_aviate:block/aluminium/aqua/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 29.0
+   },
+   "model": "create_aviate:block/aluminium/verdant/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 30.0
+   },
+   "model": "create_aviate:block/aluminium/forest/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 31.0
+   },
+   "model": "create_aviate:block/aluminium/ginger/polished_aluminum"
+  },
+  {
+   "predicate": {
+    "create_aviate:finish": 32.0
+   },
+   "model": "create_aviate:block/aluminium/tan/polished_aluminum"
+  }
+ ]
+}

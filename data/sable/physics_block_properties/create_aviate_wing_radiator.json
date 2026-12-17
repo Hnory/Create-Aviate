@@ -1,0 +1,6 @@
+{
+  "selector": "create_aviate:wing_radiator",
+  "properties": {
+    "sable:mass": 0.6
+  }
+}

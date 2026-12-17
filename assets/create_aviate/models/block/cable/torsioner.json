@@ -1,0 +1,22 @@
+{
+    "textures": {
+        "particle": "create_aviate:block/torsioner",
+        "2": "create_aviate:block/torsioner"
+    },
+    "elements": [
+        {
+            "name": "torsioner",
+            "from": [5, -4, 5],
+            "to": [11, -1, 11],
+            "rotation": {"angle": 0, "axis": "y", "origin": [5, -1, 4]},
+            "faces": {
+                "north": {"uv": [7, 0, 13, 3], "texture": "#2"},
+                "east": {"uv": [7, 0, 13, 3], "texture": "#2"},
+                "south": {"uv": [7, 0, 13, 3], "texture": "#2"},
+                "west": {"uv": [7, 0, 13, 3], "texture": "#2"},
+                "up": {"uv": [6, 6, 0, 0], "texture": "#2"},
+                "down": {"uv": [6, 0, 0, 6], "texture": "#2"}
+            }
+        }
+    ]
+}

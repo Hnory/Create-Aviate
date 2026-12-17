@@ -1,0 +1,264 @@
+{
+ "parent": "create_aviate:block/pilot_seat/floor_leather",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -1.5,
+    0
+   ],
+   "scale": [
+    0.42,
+    0.42,
+    0.42
+   ]
+  },
+  "ground": {
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.25,
+    0.25,
+    0.25
+   ]
+  },
+  "fixed": {
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    75,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    2.5,
+    0
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "create_aviate:cushion": 1.0
+   },
+   "model": "create_aviate:item/pilot_seat/white"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 2.0
+   },
+   "model": "create_aviate:item/pilot_seat/orange"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 3.0
+   },
+   "model": "create_aviate:item/pilot_seat/magenta"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 4.0
+   },
+   "model": "create_aviate:item/pilot_seat/light_blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 5.0
+   },
+   "model": "create_aviate:item/pilot_seat/yellow"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 6.0
+   },
+   "model": "create_aviate:item/pilot_seat/lime"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 7.0
+   },
+   "model": "create_aviate:item/pilot_seat/pink"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 8.0
+   },
+   "model": "create_aviate:item/pilot_seat/gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 9.0
+   },
+   "model": "create_aviate:item/pilot_seat/light_gray"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 10.0
+   },
+   "model": "create_aviate:item/pilot_seat/cyan"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 11.0
+   },
+   "model": "create_aviate:item/pilot_seat/purple"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 12.0
+   },
+   "model": "create_aviate:item/pilot_seat/blue"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 13.0
+   },
+   "model": "create_aviate:item/pilot_seat/brown"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 14.0
+   },
+   "model": "create_aviate:item/pilot_seat/green"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 15.0
+   },
+   "model": "create_aviate:item/pilot_seat/red"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 16.0
+   },
+   "model": "create_aviate:item/pilot_seat/black"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 17.0
+   },
+   "model": "create_aviate:item/pilot_seat/maroon"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 18.0
+   },
+   "model": "create_aviate:item/pilot_seat/rose"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 19.0
+   },
+   "model": "create_aviate:item/pilot_seat/coral"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 20.0
+   },
+   "model": "create_aviate:item/pilot_seat/indigo"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 21.0
+   },
+   "model": "create_aviate:item/pilot_seat/navy"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 22.0
+   },
+   "model": "create_aviate:item/pilot_seat/slate"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 23.0
+   },
+   "model": "create_aviate:item/pilot_seat/olive"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 24.0
+   },
+   "model": "create_aviate:item/pilot_seat/amber"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 25.0
+   },
+   "model": "create_aviate:item/pilot_seat/beige"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 26.0
+   },
+   "model": "create_aviate:item/pilot_seat/teal"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 27.0
+   },
+   "model": "create_aviate:item/pilot_seat/mint"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 28.0
+   },
+   "model": "create_aviate:item/pilot_seat/aqua"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 29.0
+   },
+   "model": "create_aviate:item/pilot_seat/verdant"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 30.0
+   },
+   "model": "create_aviate:item/pilot_seat/forest"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 31.0
+   },
+   "model": "create_aviate:item/pilot_seat/ginger"
+  },
+  {
+   "predicate": {
+    "create_aviate:cushion": 32.0
+   },
+   "model": "create_aviate:item/pilot_seat/tan"
+  }
+ ]
+}

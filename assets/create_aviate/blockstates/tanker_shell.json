@@ -1,0 +1,103 @@
+{
+ "variants": {
+  "finish=natural": {
+   "model": "create_aviate:block/tanker/natural/shell"
+  },
+  "finish=white": {
+   "model": "create_aviate:block/tanker/white/shell"
+  },
+  "finish=orange": {
+   "model": "create_aviate:block/tanker/orange/shell"
+  },
+  "finish=magenta": {
+   "model": "create_aviate:block/tanker/magenta/shell"
+  },
+  "finish=light_blue": {
+   "model": "create_aviate:block/tanker/light_blue/shell"
+  },
+  "finish=yellow": {
+   "model": "create_aviate:block/tanker/yellow/shell"
+  },
+  "finish=lime": {
+   "model": "create_aviate:block/tanker/lime/shell"
+  },
+  "finish=pink": {
+   "model": "create_aviate:block/tanker/pink/shell"
+  },
+  "finish=gray": {
+   "model": "create_aviate:block/tanker/gray/shell"
+  },
+  "finish=light_gray": {
+   "model": "create_aviate:block/tanker/light_gray/shell"
+  },
+  "finish=cyan": {
+   "model": "create_aviate:block/tanker/cyan/shell"
+  },
+  "finish=purple": {
+   "model": "create_aviate:block/tanker/purple/shell"
+  },
+  "finish=blue": {
+   "model": "create_aviate:block/tanker/blue/shell"
+  },
+  "finish=brown": {
+   "model": "create_aviate:block/tanker/brown/shell"
+  },
+  "finish=green": {
+   "model": "create_aviate:block/tanker/green/shell"
+  },
+  "finish=red": {
+   "model": "create_aviate:block/tanker/red/shell"
+  },
+  "finish=black": {
+   "model": "create_aviate:block/tanker/black/shell"
+  },
+  "finish=maroon": {
+   "model": "create_aviate:block/tanker/maroon/shell"
+  },
+  "finish=rose": {
+   "model": "create_aviate:block/tanker/rose/shell"
+  },
+  "finish=coral": {
+   "model": "create_aviate:block/tanker/coral/shell"
+  },
+  "finish=indigo": {
+   "model": "create_aviate:block/tanker/indigo/shell"
+  },
+  "finish=navy": {
+   "model": "create_aviate:block/tanker/navy/shell"
+  },
+  "finish=slate": {
+   "model": "create_aviate:block/tanker/slate/shell"
+  },
+  "finish=olive": {
+   "model": "create_aviate:block/tanker/olive/shell"
+  },
+  "finish=amber": {
+   "model": "create_aviate:block/tanker/amber/shell"
+  },
+  "finish=beige": {
+   "model": "create_aviate:block/tanker/beige/shell"
+  },
+  "finish=teal": {
+   "model": "create_aviate:block/tanker/teal/shell"
+  },
+  "finish=mint": {
+   "model": "create_aviate:block/tanker/mint/shell"
+  },
+  "finish=aqua": {
+   "model": "create_aviate:block/tanker/aqua/shell"
+  },
+  "finish=verdant": {
+   "model": "create_aviate:block/tanker/verdant/shell"
+  },
+  "finish=forest": {
+   "model": "create_aviate:block/tanker/forest/shell"
+  },
+  "finish=ginger": {
+   "model": "create_aviate:block/tanker/ginger/shell"
+  },
+  "finish=tan": {
+   "model": "create_aviate:block/tanker/tan/shell"
+  }
+ }
+}

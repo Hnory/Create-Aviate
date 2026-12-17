@@ -1,0 +1,13 @@
+{
+    "type": "create:pressing",
+    "ingredients": [
+        {
+            "item": "simulated:spring"
+        }
+    ],
+    "results": [
+        {
+            "id": "create_aviate:torsioner"
+        }
+    ]
+}

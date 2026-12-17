@@ -1,0 +1,18 @@
+{
+ "replace": false,
+ "values": [
+  "#create_aviate:engines",
+  "create_aviate:large_radial_engine",
+  "create_aviate:propeller_mount",
+  "#create_aviate:wings",
+  "create_aviate:airframe_structure",
+  "create_aviate:hose_connector",
+  "create_aviate:cable_spool",
+  "create_aviate:tiny_cable_spool",
+  "create_aviate:cable_bearing",
+  "create_aviate:simulated_cable_bearing",
+  "create_aviate:wire_hook",
+  "create:mechanical_bearing",
+  "create_aviate:large_propeller_hub"
+ ]
+}

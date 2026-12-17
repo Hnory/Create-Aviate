@@ -1,0 +1,11 @@
+{
+  "parent": "create_aviate:block/instruments/brake_latch_complete",
+  "_comment": "The block-centre box is already on 0.5. The gui translation is the vertex mass, which sits off that box. Putting the translation back to 0 recentres the empty space and leaves the latch off to one side of the slot.",
+  "display": {
+    "gui": { "rotation": [30, 225, 0], "translation": [-3.49, -0.91, 1.27], "scale": [1.516, 1.516, 1.516] },
+    "ground": { "rotation": [30, 225, 0], "translation": [0, 2, 0], "scale": [0.758, 0.758, 0.758] },
+    "fixed": { "rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [0.91, 0.91, 0.91] },
+    "firstperson_righthand": { "rotation": [60, -20, 0], "translation": [0, 3, 0], "scale": [0.91, 0.91, 0.91] },
+    "thirdperson_righthand": { "rotation": [60, -20, 0], "translation": [0, 3.5, 0], "scale": [0.91, 0.91, 0.91] }
+  }
+}

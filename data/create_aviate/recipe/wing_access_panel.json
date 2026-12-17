@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"building","pattern":["SS","NH"],"key":{"S":{"item":"create:iron_sheet"},"N":{"item":"minecraft:iron_nugget"},"H":{"item":"minecraft:tripwire_hook"}},"result":{"id":"create_aviate:wing_access_panel","count":1}}
